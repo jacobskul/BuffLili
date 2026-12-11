@@ -1,0 +1,5790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="BuffLili" />
+  <meta name="theme-color" content="#FAF8F5" />
+  <title>BuffLili — Strength & Pilates</title>
+  <link id="apple-touch-icon" rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+  <link id="manifest-link" rel="manifest" href="" />
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-soft: #F3EFEA;
+      --ink: #1E242B;
+      --muted: #64707D;
+      --border: #E6DFD5;
+      --lift: #D96B52;
+      --lift-soft: #FDF1EE;
+      --lift-dark: #B8523B;
+      --pilates: #3D7A68;
+      --pilates-soft: #EDF5F2;
+      --pilates-dark: #2C5C4E;
+      --gold: #C88A2B;
+      --gold-soft: #FCF6EB;
+      --danger: #C94A4A;
+      --radius: 18px;
+      --shadow: 0 4px 18px rgba(30, 36, 43, 0.05);
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      padding-top: calc(12px + var(--safe-top));
+      padding-bottom: calc(96px + var(--safe-bottom));
+    }
+
+    .container {
+      max-width: 540px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Motivational Top Popup Toast */
+    .quote-toast {
+      position: fixed;
+      top: calc(10px + var(--safe-top));
+      left: 12px;
+      right: 12px;
+      max-width: 516px;
+      margin: 0 auto;
+      background: #1E242B;
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      z-index: 70;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(-18px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .quote-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .quote-toast-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--lift), var(--pilates));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .quote-toast-text {
+      font-size: 13px;
+      line-height: 1.38;
+      font-weight: 500;
+      flex: 1;
+    }
+
+    .quote-toast-close {
+      background: rgba(255, 255, 255, 0.14);
+      border: none;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--lift), #E68A73);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: -0.5px;
+      box-shadow: 0 3px 10px rgba(217, 107, 82, 0.28);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+    }
+
+    .brand p {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .vault-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--pilates-dark);
+      cursor: pointer;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--pilates);
+    }
+
+    /* Safari Home Screen Banner */
+    .install-banner {
+      background: var(--gold-soft);
+      border: 1px solid #EED9B7;
+      border-radius: 14px;
+      padding: 11px 14px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: #6B4914;
+      display: none;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .install-banner.show {
+      display: flex;
+    }
+
+    .install-banner button {
+      background: none;
+      border: none;
+      color: #6B4914;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 0 4px;
+      cursor: pointer;
+    }
+
+    /* Weekly Ring Card */
+    .week-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .week-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .week-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .week-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .goal-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--muted);
+    }
+
+    .goal-badge.done {
+      background: var(--pilates-soft);
+      color: var(--pilates-dark);
+    }
+
+    .week-slots {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .slot {
+      border-radius: 12px;
+      padding: 9px 6px;
+      text-align: center;
+      border: 1.5px dashed var(--border);
+      background: var(--bg);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      transition: all 0.2s ease;
+    }
+
+    .slot span {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      margin-top: 2px;
+      opacity: 0.85;
+    }
+
+    .slot.filled-lift {
+      border-style: solid;
+      border-color: var(--lift);
+      background: var(--lift-soft);
+      color: var(--lift-dark);
+    }
+
+    .slot.filled-pilates {
+      border-style: solid;
+      border-color: var(--pilates);
+      background: var(--pilates-soft);
+      color: var(--pilates-dark);
+    }
+
+    /* Workout Selector Pills */
+    .selector-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin: 0 0 8px 2px;
+    }
+
+    .workout-pills {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+
+    .workout-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .pill {
+      flex: 0 0 auto;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: all 0.15s ease;
+    }
+
+    .pill small {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .pill.active-lift {
+      border-color: var(--lift);
+      background: var(--lift);
+      color: #fff;
+    }
+
+    .pill.active-lift small {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .pill.active-pilates {
+      border-color: var(--pilates);
+      background: var(--pilates);
+      color: #fff;
+    }
+
+    .pill.active-pilates small {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    /* Exercise Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .ex-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .ex-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .ex-meta {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .ex-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .range-tag {
+      background: var(--lift-soft);
+      color: var(--lift-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 10px;
+    }
+
+    .switch-ex-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink);
+      border-radius: 9px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .switch-ex-btn:active {
+      background: var(--border);
+    }
+
+    .progression-hint {
+      background: var(--surface-soft);
+      border-radius: 11px;
+      padding: 8px 11px;
+      font-size: 12px;
+      color: var(--ink);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .progression-hint.ready {
+      background: var(--pilates-soft);
+      color: var(--pilates-dark);
+      font-weight: 600;
+    }
+
+    /* Set Rows */
+    .set-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .set-row {
+      display: grid;
+      grid-template-columns: 44px 1fr 1fr 44px;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 7px 8px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .set-row.completed {
+      background: var(--pilates-soft);
+      border-color: #B9D8CE;
+    }
+
+    .set-row.warmup-row {
+      background: var(--gold-soft);
+      border: 1px dashed #E4C99B;
+      margin-bottom: 2px;
+    }
+
+    .set-row.warmup-row.completed {
+      background: var(--pilates-soft);
+      border-style: solid;
+      border-color: #B9D8CE;
+    }
+
+    .warmup-badge {
+      font-size: 11px;
+      font-weight: 800;
+      color: #8A5D19;
+      text-align: center;
+      line-height: 1.15;
+    }
+
+    .warmup-badge span {
+      display: block;
+      font-size: 9px;
+      font-weight: 600;
+      opacity: 0.85;
+    }
+
+    .set-row.warmup-row.completed .warmup-badge {
+      color: var(--pilates-dark);
+    }
+
+    .dual-inputs {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .mini-field {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+
+    .mini-field span {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .setting-row .dual-inputs input[type="number"] {
+      width: 74px;
+      padding: 6px 8px;
+    }
+
+    .set-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .stepper {
+      display: flex;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+
+    .stepper button {
+      width: 30px;
+      height: 34px;
+      border: none;
+      background: transparent;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .stepper input {
+      width: 100%;
+      min-width: 0;
+      border: none;
+      text-align: center;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      background: transparent;
+      padding: 0;
+      -moz-appearance: textfield;
+    }
+
+    .stepper input::-webkit-outer-spin-button,
+    .stepper input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    .unit-label {
+      font-size: 10px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 2px;
+      font-weight: 600;
+    }
+
+    .check-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: transparent;
+      font-size: 18px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .set-row.completed .check-btn {
+      background: var(--pilates);
+      border-color: var(--pilates);
+      color: #fff;
+    }
+
+    .note-row {
+      margin-top: 10px;
+    }
+
+    .note-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    .note-input::placeholder {
+      color: #96A0AB;
+      font-size: 13px;
+    }
+
+    /* Pilates Video Card */
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #161A1E;
+      margin: 12px 0;
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .offline-cues {
+      display: none;
+      background: var(--pilates-soft);
+      border: 1px solid #C3DFD6;
+      border-radius: 14px;
+      padding: 14px;
+      margin: 12px 0;
+      font-size: 13px;
+    }
+
+    .offline-cues.show {
+      display: block;
+    }
+
+    .tv-tip {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* Buttons */
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.99);
+    }
+
+    .btn-lift {
+      background: var(--lift);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(217, 107, 82, 0.28);
+    }
+
+    .btn-pilates {
+      background: var(--pilates);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(61, 122, 104, 0.26);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      margin-bottom: 10px;
+    }
+
+    .btn-danger {
+      background: #FDF1F1;
+      color: var(--danger);
+      border: 1px solid #F0CACA;
+    }
+
+    /* Toggle Switch */
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 48px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #D5CEC4;
+      transition: 0.2s;
+      border-radius: 999px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 22px;
+      width: 22px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: 0.2s;
+      border-radius: 50%;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    }
+
+    .switch input:checked + .slider {
+      background-color: var(--pilates);
+    }
+
+    .switch input:checked + .slider:before {
+      transform: translateX(20px);
+    }
+
+    /* Floating Rest Timer Bar */
+    .timer-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: calc(68px + var(--safe-bottom));
+      max-width: 516px;
+      margin: 0 auto;
+      background: #1E242B;
+      color: #fff;
+      border-radius: 16px;
+      padding: 10px 14px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+      z-index: 40;
+    }
+
+    .timer-bar.show {
+      display: flex;
+    }
+
+    .timer-time {
+      font-size: 20px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timer-controls {
+      display: flex;
+      gap: 6px;
+    }
+
+    .timer-controls button {
+      border: none;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border-radius: 9px;
+      padding: 7px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Bottom Navigation */
+    nav.bottom-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 8px 16px calc(8px + var(--safe-bottom));
+      display: flex;
+      justify-content: space-around;
+      z-index: 30;
+    }
+
+    .nav-item {
+      border: none;
+      background: none;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      padding: 4px 16px;
+      cursor: pointer;
+    }
+
+    .nav-item.active {
+      color: var(--lift);
+    }
+
+    /* History & Vault Views */
+    .view {
+      display: none;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    .history-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .history-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .badge-type {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 3px;
+    }
+
+    .badge-lift {
+      background: var(--lift-soft);
+      color: var(--lift-dark);
+    }
+
+    .badge-pilates {
+      background: var(--pilates-soft);
+      color: var(--pilates-dark);
+    }
+
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .setting-row:last-child {
+      border-bottom: none;
+    }
+
+    .setting-row input[type="number"],
+    .setting-row input[type="text"] {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 9px;
+      padding: 6px 10px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+      width: 110px;
+      text-align: right;
+    }
+
+    /* Celebration Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 24, 29, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.show {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border-radius: 22px;
+      padding: 22px;
+      max-width: 400px;
+      width: 100%;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.22);
+    }
+
+    .modal-card h3 {
+      margin: 0 0 8px;
+      font-size: 19px;
+    }
+
+    .modal-card p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .modal-quote {
+      background: var(--gold-soft);
+      border-left: 3px solid var(--gold);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      font-style: italic;
+      color: #5C4012;
+    }
+
+    .levelup-list {
+      background: var(--pilates-soft);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 16px;
+      font-size: 13px;
+      color: var(--pilates-dark);
+    }
+
+    .levelup-list div {
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .levelup-list div:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Exercise Library Picker Modal */
+    .picker-card {
+      background: var(--surface);
+      border-radius: 22px;
+      padding: 18px;
+      max-width: 500px;
+      width: 100%;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.26);
+    }
+
+    .picker-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .picker-top h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .picker-close {
+      border: none;
+      background: var(--surface-soft);
+      color: var(--ink);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .picker-search {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 16px;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .cat-pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      scrollbar-width: none;
+      flex-shrink: 0;
+    }
+
+    .cat-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cat-pill {
+      flex: 0 0 auto;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .cat-pill.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #fff;
+    }
+
+    .picker-count {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .picker-list {
+      overflow-y: auto;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-right: 2px;
+    }
+
+    .lib-item {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 13px;
+      padding: 11px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .lib-item:active {
+      background: var(--surface-soft);
+    }
+
+    .lib-item.current-slot {
+      border-color: var(--lift);
+      background: var(--lift-soft);
+    }
+
+    .lib-item-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .lib-item-sub {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .lib-item-right {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .lib-cat-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .lib-wt-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--pilates-dark);
+      margin-top: 3px;
+    }
+
+    .custom-ex-box {
+      background: var(--surface-soft);
+      border-radius: 13px;
+      padding: 12px;
+      margin-bottom: 10px;
+      display: none;
+    }
+
+    .custom-ex-box.show {
+      display: block;
+    }
+
+    .custom-ex-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .custom-ex-box input, .custom-ex-box select {
+      width: 100%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <!-- Motivational Quote Toast -->
+  <div class="quote-toast" id="quote-toast" role="status" aria-live="polite" onclick="hideQuoteToast()" title="Tap to dismiss">
+    <div class="quote-toast-icon">✦</div>
+    <div class="quote-toast-text" id="quote-toast-text"></div>
+    <button class="quote-toast-close" onclick="hideQuoteToast()" aria-label="Dismiss quote">✕</button>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-badge" aria-label="BuffLili Goose">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M28 45V54M35 46V55M24 54H31M31 55H39" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M15 35L21 37L19 43L13 40Z" fill="#FFFDF9"/>
+            <ellipse cx="31" cy="39" rx="13" ry="9" fill="#FFFDF9"/>
+            <path d="M36 40C36 40 39 24 39 19C39 14 45 14 45 19C45 24 43 39 43 39Z" fill="#FFFDF9"/>
+            <circle cx="42" cy="18" r="5.5" fill="#FFFDF9"/>
+            <path d="M46 17.5H54C55.2 17.5 55.2 20.5 54 20.5H46V17.5Z" fill="#F59E0B"/>
+            <circle cx="43.5" cy="17" r="1.2" fill="#1E242B"/>
+          </svg>
+        </div>
+        <div>
+          <h1>BuffLili</h1>
+          <p>2x Lift • 2x Pilates</p>
+        </div>
+      </div>
+      <button class="vault-pill" onclick="switchView('vault')" title="Storage & Backup Status">
+        <span class="dot" id="vault-dot"></span>
+        <span id="vault-label">Protected</span>
+      </button>
+    </header>
+
+    <div class="install-banner" id="install-banner">
+      <div>
+        <strong>Tip for iPhone:</strong> Tap Safari's <strong>Share</strong> button and choose <strong>Add to Home Screen</strong> so iOS locks in your data permanently and opens full-screen.
+      </div>
+      <button onclick="dismissInstallBanner()" aria-label="Dismiss">✕</button>
+    </div>
+
+    <!-- VIEW 1: TRAIN -->
+    <main id="view-train" class="view active">
+      <section class="week-card">
+        <div class="week-top">
+          <div>
+            <div class="week-title">This Week's Rhythm</div>
+            <div class="week-sub" id="week-summary-text">0 of 4 weekly targets completed</div>
+          </div>
+          <div class="goal-badge" id="week-goal-badge">In Progress</div>
+        </div>
+        <div class="week-slots" id="week-slots"></div>
+      </section>
+
+      <div class="selector-label">Choose Session</div>
+      <div class="workout-pills" id="workout-pills"></div>
+
+      <div id="session-container"></div>
+    </main>
+
+    <!-- VIEW 2: HISTORY -->
+    <section id="view-history" class="view">
+      <div class="card">
+        <h2 style="margin:0 0 4px; font-size:18px;">Completed Sessions</h2>
+        <p style="margin:0 0 12px; font-size:13px; color:var(--muted);">Every lift and Pilates flow logged on this device.</p>
+        <div id="history-list"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: VAULT & SETTINGS -->
+    <section id="view-vault" class="view">
+      <div class="card">
+        <h2 style="margin:0 0 6px; font-size:18px;">Data Vault & Protection</h2>
+        <p style="margin:0 0 12px; font-size:13px; color:var(--muted);" id="storage-status-text">
+          Checking storage protection...
+        </p>
+        <button class="btn btn-pilates" style="margin-bottom:10px;" onclick="exportBackupFile()">
+          Save Backup File (iCloud / Files)
+        </button>
+        <button class="btn btn-outline" onclick="copyBackupClipboard()">
+          Copy Backup Code to Clipboard
+        </button>
+        <label class="btn btn-outline" style="cursor:pointer;">
+          Restore from Backup File (.json)
+          <input type="file" accept=".json,application/json" style="display:none;" onchange="importBackupFile(event)" />
+        </label>
+        <button class="btn btn-outline" style="margin-bottom:0;" onclick="promptPasteRestore()">
+          Paste Backup Code
+        </button>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 6px; font-size:18px;">Timer, Motivation & Active Lifts</h2>
+        <p style="margin:0 0 10px; font-size:13px; color:var(--muted);">Customize rest intervals, motivational popups, and weights for your active Lift A & Lift B exercises.</p>
+        <div class="setting-row">
+          <div>
+            <div style="font-weight:700;">Motivational Popups</div>
+            <div style="font-size:12px; color:var(--muted);">Random boost on set checks & session finish</div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="setting-quotes" onchange="toggleQuotesSetting(this.checked)" />
+            <span class="slider"></span>
+          </label>
+        </div>
+        <div class="setting-row">
+          <span>Preview Random Quote</span>
+          <button type="button" onclick="triggerMotivationalQuote(true)" style="border:1px solid var(--border); background:var(--surface-soft); border-radius:9px; padding:6px 12px; font-size:13px; font-weight:700; color:var(--ink); cursor:pointer;">Show One</button>
+        </div>
+        <div class="setting-row">
+          <span>Rest Timer (seconds)</span>
+          <input type="number" id="setting-rest" min="15" max="300" step="15" onchange="updateRestSetting(this.value)" />
+        </div>
+        <div id="increment-settings"></div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 6px; font-size:18px;">Pilates Video IDs</h2>
+        <p style="margin:0 0 10px; font-size:13px; color:var(--muted);">Pre-loaded with your Move With Nicole routines. Edit only if you ever want to swap a link.</p>
+        <div id="video-settings"></div>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 6px; font-size:18px;">Danger Zone</h2>
+        <p style="margin:0 0 12px; font-size:13px; color:var(--muted);">Protected by double-confirmation so data cannot be wiped by accident.</p>
+        <button class="btn btn-danger" onclick="safeResetAll()">Reset App Data</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Floating Rest Timer -->
+  <div class="timer-bar" id="timer-bar">
+    <div>
+      <div style="font-size:11px; opacity:0.75; font-weight:600;">REST TIMER</div>
+      <div class="timer-time" id="timer-display">01:30</div>
+    </div>
+    <div class="timer-controls">
+      <button onclick="adjustTimer(-15)">-15s</button>
+      <button onclick="adjustTimer(15)">+15s</button>
+      <button onclick="stopTimer()">Skip</button>
+    </div>
+  </div>
+
+  <!-- Celebration / Info Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" onclick="closeModal(event)">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <h3 id="modal-title">Session Saved!</h3>
+      <p id="modal-body"></p>
+      <div class="modal-quote" id="modal-quote" style="display:none;"></div>
+      <div class="levelup-list" id="modal-levelups" style="display:none;"></div>
+      <button class="btn btn-lift" onclick="forceCloseModal()">Awesome</button>
+    </div>
+  </div>
+
+  <!-- Exercise Library Picker Modal -->
+  <div class="modal-backdrop" id="picker-backdrop" onclick="closePickerModal(event)">
+    <div class="picker-card" onclick="event.stopPropagation()">
+      <div class="picker-top">
+        <h3 id="picker-title">Switch Exercise</h3>
+        <button class="picker-close" onclick="forceClosePicker()" aria-label="Close library">✕</button>
+      </div>
+
+      <input
+        type="search"
+        id="picker-search"
+        class="picker-search"
+        placeholder="Search exercises or muscles (e.g., squat, row, glutes)..."
+        oninput="renderPickerList()"
+      />
+
+      <div class="cat-pills" id="picker-categories"></div>
+
+      <div class="picker-count">
+        <span id="picker-count-text">Showing exercises</span>
+        <button type="button" onclick="toggleCustomExForm()" style="border:none; background:none; color:var(--lift-dark); font-size:12px; font-weight:700; cursor:pointer; padding:0;">+ Custom Exercise</button>
+      </div>
+
+      <div class="custom-ex-box" id="custom-ex-box">
+        <div style="font-size:13px; font-weight:700; margin-bottom:6px;">Add Custom Exercise</div>
+        <input type="text" id="custom-ex-name" placeholder="Exercise name (e.g., Landmine Belt Squat)" />
+        <div class="custom-ex-grid">
+          <select id="custom-ex-cat">
+            <option value="Legs">Legs</option>
+            <option value="Chest">Chest</option>
+            <option value="Back & Hinge">Back & Hinge</option>
+            <option value="Shoulders">Shoulders</option>
+            <option value="Arms">Arms</option>
+            <option value="Core">Core</option>
+            <option value="Calves & Grip">Calves & Grip</option>
+            <option value="Olympic">Olympic</option>
+          </select>
+          <input type="number" id="custom-ex-weight" step="2.5" min="0" value="25" placeholder="Start lbs" />
+        </div>
+        <button type="button" class="btn btn-lift" style="margin-top:8px; padding:10px; font-size:13px;" onclick="saveAndSelectCustomExercise()">
+          Add & Use Exercise
+        </button>
+      </div>
+
+      <div class="picker-list" id="picker-list"></div>
+    </div>
+  </div>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" id="nav-train" onclick="switchView('train')">
+      <span>Train</span>
+    </button>
+    <button class="nav-item" id="nav-history" onclick="switchView('history')">
+      <span>History</span>
+    </button>
+    <button class="nav-item" id="nav-vault" onclick="switchView('vault')">
+      <span>Vault</span>
+    </button>
+  </nav>
+
+  <script>
+    const STORAGE_KEY = 'bufflili_state_v1';
+    const DB_NAME = 'BuffLiliVaultDB';
+    const DB_STORE = 'kv';
+
+    const MOTIVATIONAL_QUOTES = [
+      "Strong body, calm mind—one clean rep at a time.",
+      "Consistency beats intensity every single week. You showed up!",
+      "Belt squats today, effortless stairs and hikes tomorrow.",
+      "Your future self is already thanking you for putting in this work.",
+      "Precision in Pilates, power on the weights—unstoppable combo.",
+      "Small rep increases add up to massive strength over a season.",
+      "Breathe through the sticky point. You are stronger than you think.",
+      "Quality reps over rushed reps—own every inch of the movement.",
+      "Two lifts, two flows, zero burnout. That's sustainable strength.",
+      "You don't have to feel 100% motivated to have a 100% solid session.",
+      "Strong glutes, strong core, happy spine.",
+      "Every completed set is a vote for the stronger version of you.",
+      "Control the lowering phase—that's where the real strength is built.",
+      "Showing up on a busy week is the ultimate superpower.",
+      "Progress isn't always louder; sometimes it's just one extra rep.",
+      "Stronger muscles, steadier posture, higher energy all week.",
+      "Rest up, take a deep breath, and own the next set.",
+      "You're building strength that carries into everything outside the gym.",
+      "Grace and grit in the same routine—keep rolling, Lili!",
+      "One rep closer to bumping that weight up.",
+      "Deep core engaged, shoulders down, crown of the head tall.",
+      "The hardest part was starting today's session—and you already did it.",
+      "Muscle remembers. Every session wakes up more strength.",
+      "Take your rest—recovery between sets is how you lift strong.",
+      "Steady, patient, resilient. That's how real transformation happens.",
+      "Good form is the flex. Keep it smooth and controlled.",
+      "Celebrating the rep you couldn't do a month ago.",
+      "Strength isn't built in a single heroic workout; it's built in weeks like this.",
+      "Stronger back, stronger hips, unstoppable confidence.",
+      "Exhale on the effort—let your core brace and carry the load.",
+      "Even a 20-minute flow keeps the momentum alive.",
+      "BuffLili mode: activated. Keep crushing it!"
+    ];
+
+    const EXERCISE_LIBRARY = {
+  "bench_press": {
+    "id": "bench_press",
+    "category": "Chest",
+    "name": "Bench Press",
+    "muscles": "Chest, Front Delts & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Retract shoulder blades, plant feet, lower bar to mid-chest with control.",
+    "note": ""
+  },
+  "incline_barbell_bench_press": {
+    "id": "incline_barbell_bench_press",
+    "category": "Chest",
+    "name": "Incline Barbell Bench Press",
+    "muscles": "Upper Chest, Front Delts & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Set bench to 30\u201345\u00b0, lower bar to upper chest, drive elbows up and in.",
+    "note": ""
+  },
+  "decline_bench_press": {
+    "id": "decline_bench_press",
+    "category": "Chest",
+    "name": "Decline Bench Press",
+    "muscles": "Lower Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Secure legs, lower bar to lower chest, keep wrists stacked.",
+    "note": ""
+  },
+  "close_grip_bench_press": {
+    "id": "close_grip_bench_press",
+    "category": "Chest",
+    "name": "Close-Grip Bench Press",
+    "muscles": "Triceps & Inner Chest",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Hands shoulder-width apart, tuck elbows close to torso.",
+    "note": ""
+  },
+  "wide_grip_bench_press": {
+    "id": "wide_grip_bench_press",
+    "category": "Chest",
+    "name": "Wide-Grip Bench Press",
+    "muscles": "Outer Chest & Pecs",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Wider grip shortens stroke and emphasizes outer pecs.",
+    "note": ""
+  },
+  "pause_bench_press": {
+    "id": "pause_bench_press",
+    "category": "Chest",
+    "name": "Pause Bench Press",
+    "muscles": "Chest & Bottom-End Power",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Pause 1\u20132 seconds motionless on chest before pressing.",
+    "note": ""
+  },
+  "dumbbell_bench_press": {
+    "id": "dumbbell_bench_press",
+    "category": "Chest",
+    "name": "Dumbbell Bench Press",
+    "muscles": "Chest, Front Delts & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Lower dumbbells to chest level with elbows at ~45\u00b0, press smoothly.",
+    "note": ""
+  },
+  "incline_db_press": {
+    "id": "incline_db_press",
+    "category": "Chest",
+    "name": "Incline Dumbbell Press",
+    "muscles": "Upper Chest, Front Delts & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Set bench to ~30\u00b0. Keep wrists stacked and shoulders tucked down.",
+    "note": ""
+  },
+  "decline_dumbbell_press": {
+    "id": "decline_dumbbell_press",
+    "category": "Chest",
+    "name": "Decline Dumbbell Press",
+    "muscles": "Lower Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Control the descent and press dumbbells together without clanking.",
+    "note": ""
+  },
+  "neutral_grip_dumbbell_press": {
+    "id": "neutral_grip_dumbbell_press",
+    "category": "Chest",
+    "name": "Neutral-Grip Dumbbell Press",
+    "muscles": "Chest & Shoulder-Safe Pressing",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Palms facing each other to keep shoulders tucked and comfortable.",
+    "note": ""
+  },
+  "single_arm_dumbbell_bench_press": {
+    "id": "single_arm_dumbbell_bench_press",
+    "category": "Chest",
+    "name": "Single-Arm Dumbbell Bench Press",
+    "muscles": "Chest & Anti-Rotation Core",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Brace abs hard so torso stays flat on bench.",
+    "note": ""
+  },
+  "dumbbell_flyes": {
+    "id": "dumbbell_flyes",
+    "category": "Chest",
+    "name": "Dumbbell Flyes",
+    "muscles": "Chest Stretch & Pecs",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Soft bend in elbows, open arms wide until gentle chest stretch, hug back up.",
+    "note": ""
+  },
+  "incline_dumbbell_flyes": {
+    "id": "incline_dumbbell_flyes",
+    "category": "Chest",
+    "name": "Incline Dumbbell Flyes",
+    "muscles": "Upper Chest",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Keep slight elbow bend fixed; focus on squeezing upper pecs together.",
+    "note": ""
+  },
+  "decline_dumbbell_flyes": {
+    "id": "decline_dumbbell_flyes",
+    "category": "Chest",
+    "name": "Decline Dumbbell Flyes",
+    "muscles": "Lower Chest",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Wide arc with soft elbows; control the stretch.",
+    "note": ""
+  },
+  "dumbbell_pullover": {
+    "id": "dumbbell_pullover",
+    "category": "Chest",
+    "name": "Dumbbell Pullover",
+    "muscles": "Chest, Lats & Ribcage Mobility",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Lower dumbbell behind head with soft elbows, pull back over chest.",
+    "note": ""
+  },
+  "cable_crossover": {
+    "id": "cable_crossover",
+    "category": "Chest",
+    "name": "Cable Crossover",
+    "muscles": "Chest & Pecs",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 5,
+    "cue": "Step forward into staggered stance, bring handles together in a wide arc.",
+    "note": ""
+  },
+  "low_to_high_cable_fly": {
+    "id": "low_to_high_cable_fly",
+    "category": "Chest",
+    "name": "Low-to-High Cable Fly",
+    "muscles": "Upper Chest",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 5,
+    "cue": "Scoop handles upward from hip height to upper-chest level.",
+    "note": ""
+  },
+  "high_to_low_cable_fly": {
+    "id": "high_to_low_cable_fly",
+    "category": "Chest",
+    "name": "High-to-Low Cable Fly",
+    "muscles": "Lower Chest",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 5,
+    "cue": "Press handles downward and inward toward your midline.",
+    "note": ""
+  },
+  "standing_cable_chest_press": {
+    "id": "standing_cable_chest_press",
+    "category": "Chest",
+    "name": "Standing Cable Chest Press",
+    "muscles": "Chest & Core Stability",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 5,
+    "cue": "Split stance, press handles forward without leaning torso.",
+    "note": ""
+  },
+  "chest_dip": {
+    "id": "chest_dip",
+    "category": "Chest",
+    "name": "Chest Dip",
+    "muscles": "Lower Chest, Front Delts & Triceps",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Lean torso slightly forward, lower until shoulders are below elbows.",
+    "note": ""
+  },
+  "assisted_chest_dip": {
+    "id": "assisted_chest_dip",
+    "category": "Chest",
+    "name": "Assisted Chest Dip",
+    "muscles": "Lower Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Use band or machine assist for smooth full-depth reps.",
+    "note": ""
+  },
+  "push_up": {
+    "id": "push_up",
+    "category": "Chest",
+    "name": "Push-Up",
+    "muscles": "Chest, Core & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Body in a rigid plank line, lower chest to floor, push away evenly.",
+    "note": ""
+  },
+  "incline_push_up": {
+    "id": "incline_push_up",
+    "category": "Chest",
+    "name": "Incline Push-Up",
+    "muscles": "Chest & Triceps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Hands elevated on bench; great controlled pressing variation.",
+    "note": ""
+  },
+  "decline_push_up": {
+    "id": "decline_push_up",
+    "category": "Chest",
+    "name": "Decline Push-Up",
+    "muscles": "Upper Chest & Front Delts",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Feet elevated on bench; keep core tight and hips level.",
+    "note": ""
+  },
+  "deficit_push_up": {
+    "id": "deficit_push_up",
+    "category": "Chest",
+    "name": "Deficit Push-Up",
+    "muscles": "Chest & Front Delts",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Hands on dumbbells or blocks for deeper chest stretch at the bottom.",
+    "note": ""
+  },
+  "landmine_chest_press": {
+    "id": "landmine_chest_press",
+    "category": "Chest",
+    "name": "Landmine Chest Press",
+    "muscles": "Upper Chest & Shoulders",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Press barbell arc upward and inward; extra friendly on shoulder joints.",
+    "note": ""
+  },
+  "single_arm_landmine_press": {
+    "id": "single_arm_landmine_press",
+    "category": "Chest",
+    "name": "Single-Arm Landmine Press",
+    "muscles": "Upper Chest, Shoulders & Core",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Brace core against rotation and press smoothly along the arc.",
+    "note": ""
+  },
+  "floor_press": {
+    "id": "floor_press",
+    "category": "Chest",
+    "name": "Floor Press",
+    "muscles": "Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Pause triceps gently on the floor to eliminate momentum before pressing.",
+    "note": ""
+  },
+  "dumbbell_floor_press": {
+    "id": "dumbbell_floor_press",
+    "category": "Chest",
+    "name": "Dumbbell Floor Press",
+    "muscles": "Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Great shoulder-safe press; pause elbows lightly on mat each rep.",
+    "note": ""
+  },
+  "spoto_press": {
+    "id": "spoto_press",
+    "category": "Chest",
+    "name": "Spoto Press",
+    "muscles": "Chest & Mid-Range Power",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Pause 1 inch above chest for 1 second before driving bar up.",
+    "note": ""
+  },
+  "larsen_press": {
+    "id": "larsen_press",
+    "category": "Chest",
+    "name": "Larsen Press",
+    "muscles": "Chest & Upper-Body Stability",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Legs extended straight out; keep core tight and press smoothly.",
+    "note": ""
+  },
+  "machine_chest_press": {
+    "id": "machine_chest_press",
+    "category": "Chest",
+    "name": "Machine Chest Press",
+    "muscles": "Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 40,
+    "increment": 5,
+    "cue": "Adjust seat so handles align with mid-chest; smooth controlled reps.",
+    "note": ""
+  },
+  "incline_machine_chest_press": {
+    "id": "incline_machine_chest_press",
+    "category": "Chest",
+    "name": "Incline Machine Chest Press",
+    "muscles": "Upper Chest",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Drive handles upward with shoulders pinned back against pad.",
+    "note": ""
+  },
+  "pec_deck_fly": {
+    "id": "pec_deck_fly",
+    "category": "Chest",
+    "name": "Pec Deck Fly",
+    "muscles": "Chest Isolation",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Keep chest proud and elbows slightly bent as pads meet in front.",
+    "note": ""
+  },
+  "smith_machine_bench_press": {
+    "id": "smith_machine_bench_press",
+    "category": "Chest",
+    "name": "Smith Machine Bench Press",
+    "muscles": "Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Guided bar path lets you focus purely on pec tension.",
+    "note": ""
+  },
+  "smith_machine_incline_press": {
+    "id": "smith_machine_incline_press",
+    "category": "Chest",
+    "name": "Smith Machine Incline Press",
+    "muscles": "Upper Chest",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Set bench to 30\u00b0 under Smith bar; controlled descent.",
+    "note": ""
+  },
+  "squeeze_press": {
+    "id": "squeeze_press",
+    "category": "Chest",
+    "name": "Squeeze Press",
+    "muscles": "Inner Chest & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Press two hex dumbbells together continuously as you push up.",
+    "note": ""
+  },
+  "svend_press": {
+    "id": "svend_press",
+    "category": "Chest",
+    "name": "Svend Press",
+    "muscles": "Inner Chest & Front Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Squeeze weight plate hard between palms while extending arms forward.",
+    "note": ""
+  },
+  "banded_push_up": {
+    "id": "banded_push_up",
+    "category": "Chest",
+    "name": "Banded Push-Up",
+    "muscles": "Chest & Lockout Strength",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Loop resistance band across upper back for accommodating tension.",
+    "note": ""
+  },
+  "rdl": {
+    "id": "rdl",
+    "category": "Back & Hinge",
+    "name": "Romanian Deadlift (RDL)",
+    "muscles": "Hamstrings, Glutes & Posterior Chain",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 10,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Soft knees, push hips straight back until deep hamstring stretch, brace core.",
+    "note": ""
+  },
+  "dumbbell_romanian_deadlift": {
+    "id": "dumbbell_romanian_deadlift",
+    "category": "Back & Hinge",
+    "name": "Dumbbell Romanian Deadlift",
+    "muscles": "Hamstrings & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 2.5,
+    "cue": "Hold dumbbells close to thighs, hinge hips back with flat back.",
+    "note": ""
+  },
+  "single_leg_romanian_deadlift": {
+    "id": "single_leg_romanian_deadlift",
+    "category": "Back & Hinge",
+    "name": "Single-Leg Romanian Deadlift",
+    "muscles": "Hamstrings, Glutes & Balance",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Reach free leg straight back as torso hinges forward; keep hips square.",
+    "note": ""
+  },
+  "conventional_deadlift": {
+    "id": "conventional_deadlift",
+    "category": "Back & Hinge",
+    "name": "Conventional Deadlift",
+    "muscles": "Posterior Chain, Glutes & Back",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 95,
+    "increment": 5,
+    "cue": "Brace core, push floor away with legs, keep bar grazing shins and thighs.",
+    "note": ""
+  },
+  "stiff_leg_deadlift": {
+    "id": "stiff_leg_deadlift",
+    "category": "Back & Hinge",
+    "name": "Stiff-Leg Deadlift",
+    "muscles": "Hamstrings & Lower Back",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 10,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Minimal knee bend, hinge from hips, keep spine neutral throughout.",
+    "note": ""
+  },
+  "sumo_deadlift": {
+    "id": "sumo_deadlift",
+    "category": "Back & Hinge",
+    "name": "Sumo Deadlift",
+    "muscles": "Glutes, Adductors & Back",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 95,
+    "increment": 5,
+    "cue": "Wide stance, toes out, drive knees open and chest up off the floor.",
+    "note": ""
+  },
+  "deficit_deadlift": {
+    "id": "deficit_deadlift",
+    "category": "Back & Hinge",
+    "name": "Deficit Deadlift",
+    "muscles": "Posterior Chain & Floor Speed",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 85,
+    "increment": 5,
+    "cue": "Stand on a low plate/platform; maintain tight back angle off floor.",
+    "note": ""
+  },
+  "deep_deficit_deadlift": {
+    "id": "deep_deficit_deadlift",
+    "category": "Back & Hinge",
+    "name": "Deep Deficit Deadlift",
+    "muscles": "Hamstrings & Glutes",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 75,
+    "increment": 5,
+    "cue": "Extended range of motion; prioritize flat back and smooth hip drive.",
+    "note": ""
+  },
+  "trap_bar_deadlift": {
+    "id": "trap_bar_deadlift",
+    "category": "Back & Hinge",
+    "name": "Trap Bar Deadlift",
+    "muscles": "Quads, Glutes & Back",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 95,
+    "increment": 5,
+    "cue": "Centered handles reduce lower-back shear; drive evenly through mid-foot.",
+    "note": ""
+  },
+  "snatch_grip_deadlift": {
+    "id": "snatch_grip_deadlift",
+    "category": "Back & Hinge",
+    "name": "Snatch-Grip Deadlift",
+    "muscles": "Upper Back, Traps & Hamstrings",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 75,
+    "increment": 5,
+    "cue": "Wide grip demands strong upper-back posture off the floor.",
+    "note": ""
+  },
+  "rack_pull": {
+    "id": "rack_pull",
+    "category": "Back & Hinge",
+    "name": "Rack Pull",
+    "muscles": "Upper Back, Traps & Glutes",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 115,
+    "increment": 5,
+    "cue": "Set pins just below knees; brace hard and lock hips through.",
+    "note": ""
+  },
+  "good_morning": {
+    "id": "good_morning",
+    "category": "Back & Hinge",
+    "name": "Good Morning",
+    "muscles": "Hamstrings, Glutes & Erectors",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Soft knees, push hips back while keeping torso rigid and braced.",
+    "note": ""
+  },
+  "seated_good_morning": {
+    "id": "seated_good_morning",
+    "category": "Back & Hinge",
+    "name": "Seated Good Morning",
+    "muscles": "Lower Back, Glutes & Adductors",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Sit wide on bench, hinge torso forward between knees with neutral spine.",
+    "note": ""
+  },
+  "barbell_hip_thrust": {
+    "id": "barbell_hip_thrust",
+    "category": "Back & Hinge",
+    "name": "Barbell Hip Thrust",
+    "muscles": "Glutes & Hamstrings",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Upper back on bench, chin tucked, drive through heels to full hip lockout.",
+    "note": ""
+  },
+  "dumbbell_hip_thrust": {
+    "id": "dumbbell_hip_thrust",
+    "category": "Back & Hinge",
+    "name": "Dumbbell Hip Thrust",
+    "muscles": "Glutes & Hamstrings",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Rest dumbbell across hip crease with pad; pause 1 second at top.",
+    "note": ""
+  },
+  "single_leg_hip_thrust": {
+    "id": "single_leg_hip_thrust",
+    "category": "Back & Hinge",
+    "name": "Single-Leg Hip Thrust",
+    "muscles": "Glutes & Pelvic Stability",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Keep hips level and drive through planted heel without arching lower back.",
+    "note": ""
+  },
+  "b_stance_hip_thrust": {
+    "id": "b_stance_hip_thrust",
+    "category": "Back & Hinge",
+    "name": "B-Stance Hip Thrust",
+    "muscles": "Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Kickstand back foot lightly for balance while working leg drives.",
+    "note": ""
+  },
+  "barbell_glute_bridge": {
+    "id": "barbell_glute_bridge",
+    "category": "Back & Hinge",
+    "name": "Barbell Glute Bridge",
+    "muscles": "Glutes",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Perform from floor; squeeze glutes hard at top of every rep.",
+    "note": ""
+  },
+  "kas_glute_bridge": {
+    "id": "kas_glute_bridge",
+    "category": "Back & Hinge",
+    "name": "Kas Glute Bridge",
+    "muscles": "Upper Glutes (Shortened Range)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Top-half controlled pulses keeping constant tension on glutes.",
+    "note": ""
+  },
+  "lat_pulldown": {
+    "id": "lat_pulldown",
+    "category": "Back & Hinge",
+    "name": "Lat Pulldown",
+    "muscles": "Lats, Upper Back & Biceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Lead with elbows toward your pockets; pause briefly at upper chest.",
+    "note": ""
+  },
+  "wide_grip_lat_pulldown": {
+    "id": "wide_grip_lat_pulldown",
+    "category": "Back & Hinge",
+    "name": "Wide-Grip Lat Pulldown",
+    "muscles": "Upper Lats & Teres Major",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 50,
+    "increment": 5,
+    "cue": "Grip just outside shoulders, pull bar to collarbone with chest lifted.",
+    "note": ""
+  },
+  "close_grip_lat_pulldown": {
+    "id": "close_grip_lat_pulldown",
+    "category": "Back & Hinge",
+    "name": "Close-Grip Lat Pulldown",
+    "muscles": "Lower Lats & Mid-Back",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Use V-bar attachment, drive elbows straight down toward hips.",
+    "note": ""
+  },
+  "neutral_grip_lat_pulldown": {
+    "id": "neutral_grip_lat_pulldown",
+    "category": "Back & Hinge",
+    "name": "Neutral-Grip Lat Pulldown",
+    "muscles": "Lats & Brachialis",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Palms facing each other; smooth full stretch at the top.",
+    "note": ""
+  },
+  "underhand_lat_pulldown": {
+    "id": "underhand_lat_pulldown",
+    "category": "Back & Hinge",
+    "name": "Underhand Lat Pulldown",
+    "muscles": "Lower Lats & Biceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Supinated grip shoulder-width apart; keep shoulders down away from ears.",
+    "note": ""
+  },
+  "single_arm_lat_pulldown": {
+    "id": "single_arm_lat_pulldown",
+    "category": "Back & Hinge",
+    "name": "Single-Arm Lat Pulldown",
+    "muscles": "Lats & Core Anti-Rotation",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Pull elbow down to hip while keeping torso square.",
+    "note": ""
+  },
+  "straight_arm_cable_pulldown": {
+    "id": "straight_arm_cable_pulldown",
+    "category": "Back & Hinge",
+    "name": "Straight-Arm Cable Pulldown",
+    "muscles": "Lats & Serratus",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Keep arms nearly straight, sweep bar from eye level to thighs.",
+    "note": ""
+  },
+  "pull_up": {
+    "id": "pull_up",
+    "category": "Back & Hinge",
+    "name": "Pull-Up",
+    "muscles": "Lats, Upper Back & Biceps",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 10,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Full hang at bottom, pull chest toward bar without kipping.",
+    "note": ""
+  },
+  "weighted_pull_up": {
+    "id": "weighted_pull_up",
+    "category": "Back & Hinge",
+    "name": "Weighted Pull-Up",
+    "muscles": "Lats & Upper Back",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 8,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Attach dip belt plate; smooth control on the eccentric.",
+    "note": ""
+  },
+  "assisted_pull_up": {
+    "id": "assisted_pull_up",
+    "category": "Back & Hinge",
+    "name": "Assisted Pull-Up",
+    "muscles": "Lats & Upper Back",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Use band or counterweight for strict, full-range reps.",
+    "note": ""
+  },
+  "neutral_grip_pull_up": {
+    "id": "neutral_grip_pull_up",
+    "category": "Back & Hinge",
+    "name": "Neutral-Grip Pull-Up",
+    "muscles": "Lats & Arms",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 10,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Shoulder-friendly parallel grip; pause briefly at top.",
+    "note": ""
+  },
+  "chin_up": {
+    "id": "chin_up",
+    "category": "Back & Hinge",
+    "name": "Chin-Up",
+    "muscles": "Lats & Biceps",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 10,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Underhand grip; drive elbows down and back.",
+    "note": ""
+  },
+  "weighted_chin_up": {
+    "id": "weighted_chin_up",
+    "category": "Back & Hinge",
+    "name": "Weighted Chin-Up",
+    "muscles": "Lats & Biceps",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 8,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Controlled descent to dead hang; strong pull to chin over bar.",
+    "note": ""
+  },
+  "seated_cable_row": {
+    "id": "seated_cable_row",
+    "category": "Back & Hinge",
+    "name": "Seated Cable Row",
+    "muscles": "Mid-Back, Lats & Rear Delts",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Sit tall, pull handle to lower ribs, squeeze shoulder blades together.",
+    "note": ""
+  },
+  "wide_grip_cable_row": {
+    "id": "wide_grip_cable_row",
+    "category": "Back & Hinge",
+    "name": "Wide-Grip Cable Row",
+    "muscles": "Upper Back & Rear Delts",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Pull wide bar toward sternum with elbows flared at ~45\u00b0.",
+    "note": ""
+  },
+  "single_arm_cable_row": {
+    "id": "single_arm_cable_row",
+    "category": "Back & Hinge",
+    "name": "Single-Arm Cable Row",
+    "muscles": "Mid-Back & Core Stability",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Let shoulder blade protract forward slightly, then row cleanly to ribs.",
+    "note": ""
+  },
+  "one_arm_dumbbell_row": {
+    "id": "one_arm_dumbbell_row",
+    "category": "Back & Hinge",
+    "name": "One-Arm Dumbbell Row",
+    "muscles": "Lats & Mid-Back",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 2.5,
+    "cue": "Brace hand on bench, row dumbbell toward hip pocket.",
+    "note": ""
+  },
+  "chest_supported_dumbbell_row": {
+    "id": "chest_supported_dumbbell_row",
+    "category": "Back & Hinge",
+    "name": "Chest-Supported Dumbbell Row",
+    "muscles": "Mid-Back & Rear Delts",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Chest on incline bench removes lower-back fatigue\u2014great before Pilates.",
+    "note": ""
+  },
+  "barbell_row": {
+    "id": "barbell_row",
+    "category": "Back & Hinge",
+    "name": "Barbell Row",
+    "muscles": "Mid-Back, Lats & Posterior Chain",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Hinge torso to ~45\u00b0, row bar to lower ribs with zero jerking.",
+    "note": ""
+  },
+  "pendlay_row": {
+    "id": "pendlay_row",
+    "category": "Back & Hinge",
+    "name": "Pendlay Row",
+    "muscles": "Explosive Upper Back & Lats",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Torso parallel to floor; reset bar dead on floor between reps.",
+    "note": ""
+  },
+  "yates_row": {
+    "id": "yates_row",
+    "category": "Back & Hinge",
+    "name": "Yates Row",
+    "muscles": "Upper Back & Biceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 55,
+    "increment": 5,
+    "cue": "More upright torso with underhand grip; pull bar into lower abs.",
+    "note": ""
+  },
+  "seal_row": {
+    "id": "seal_row",
+    "category": "Back & Hinge",
+    "name": "Seal Row",
+    "muscles": "Strict Upper Back",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Lie face down on elevated bench; pull bar to underside of bench.",
+    "note": ""
+  },
+  "t_bar_row": {
+    "id": "t_bar_row",
+    "category": "Back & Hinge",
+    "name": "T-Bar Row",
+    "muscles": "Mid-Back & Lats",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Keep chest up and pull handles deep into torso.",
+    "note": ""
+  },
+  "landmine_row": {
+    "id": "landmine_row",
+    "category": "Back & Hinge",
+    "name": "Landmine Row",
+    "muscles": "Mid-Back & Lats",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Straddle barbell, hinge at hips, pull handle smoothly to chest.",
+    "note": ""
+  },
+  "meadows_row": {
+    "id": "meadows_row",
+    "category": "Back & Hinge",
+    "name": "Meadows Row",
+    "muscles": "Upper Lats & Rear Delts",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 2.5,
+    "cue": "Staggered stance perpendicular to landmine; drive elbow high and back.",
+    "note": ""
+  },
+  "inverted_row": {
+    "id": "inverted_row",
+    "category": "Back & Hinge",
+    "name": "Inverted Row",
+    "muscles": "Upper Back & Core",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Body straight under bar, pull chest to bar, pause at top.",
+    "note": ""
+  },
+  "machine_row": {
+    "id": "machine_row",
+    "category": "Back & Hinge",
+    "name": "Machine Row",
+    "muscles": "Mid-Back & Lats",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 50,
+    "increment": 5,
+    "cue": "Chest against pad, pull handles smoothly and squeeze shoulder blades.",
+    "note": ""
+  },
+  "face_pull": {
+    "id": "face_pull",
+    "category": "Back & Hinge",
+    "name": "Face Pull",
+    "muscles": "Rear Delts, Rotator Cuff & Mid-Traps",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Pull rope toward forehead while externally rotating thumbs backward.",
+    "note": ""
+  },
+  "rear_delt_cable_fly": {
+    "id": "rear_delt_cable_fly",
+    "category": "Back & Hinge",
+    "name": "Rear Delt Cable Fly",
+    "muscles": "Rear Delts & Upper Back",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Sweep cables outward with soft elbows; avoid shrugging.",
+    "note": ""
+  },
+  "dumbbell_rear_delt_fly": {
+    "id": "dumbbell_rear_delt_fly",
+    "category": "Back & Hinge",
+    "name": "Dumbbell Rear Delt Fly",
+    "muscles": "Rear Delts",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Hinge forward, raise dumbbells out to sides leading with pinkies.",
+    "note": ""
+  },
+  "reverse_pec_deck": {
+    "id": "reverse_pec_deck",
+    "category": "Back & Hinge",
+    "name": "Reverse Pec Deck",
+    "muscles": "Rear Delts & Upper Back",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 30,
+    "increment": 5,
+    "cue": "Push handles back in wide arc keeping shoulders down.",
+    "note": ""
+  },
+  "band_pull_apart": {
+    "id": "band_pull_apart",
+    "category": "Back & Hinge",
+    "name": "Band Pull-Apart",
+    "muscles": "Rear Delts & Posture",
+    "sets": 3,
+    "minReps": 15,
+    "maxReps": 20,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Keep shoulders down and pull band across collarbone.",
+    "note": ""
+  },
+  "back_extension": {
+    "id": "back_extension",
+    "category": "Back & Hinge",
+    "name": "Back Extension",
+    "muscles": "Spinal Erectors, Glutes & Hamstrings",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Hinge at hip pad, rise to neutral spine without hyperextending.",
+    "note": ""
+  },
+  "reverse_hyperextension": {
+    "id": "reverse_hyperextension",
+    "category": "Back & Hinge",
+    "name": "Reverse Hyperextension",
+    "muscles": "Glutes & Lower Back Decompression",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 5,
+    "cue": "Swing legs up using glutes and hamstrings; great spinal decompression.",
+    "note": ""
+  },
+  "cable_pull_through": {
+    "id": "cable_pull_through",
+    "category": "Back & Hinge",
+    "name": "Cable Pull-Through",
+    "muscles": "Glutes & Hamstrings",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Hinge hips back between legs with rope, snap hips forward to stand.",
+    "note": ""
+  },
+  "kettlebell_swing": {
+    "id": "kettlebell_swing",
+    "category": "Back & Hinge",
+    "name": "Kettlebell Swing",
+    "muscles": "Posterior Chain & Conditioning",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Crisp hip hinge\u2014float bell to chest height using glute snap, not arms.",
+    "note": ""
+  },
+  "barbell_shrug": {
+    "id": "barbell_shrug",
+    "category": "Back & Hinge",
+    "name": "Barbell Shrug",
+    "muscles": "Upper Traps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Elevate shoulders straight toward ears, pause 1 second, lower slowly.",
+    "note": ""
+  },
+  "dumbbell_shrug": {
+    "id": "dumbbell_shrug",
+    "category": "Back & Hinge",
+    "name": "Dumbbell Shrug",
+    "muscles": "Upper Traps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 2.5,
+    "cue": "Hold dumbbells at sides, shrug straight up without rolling shoulders.",
+    "note": ""
+  },
+  "scapular_pull_up": {
+    "id": "scapular_pull_up",
+    "category": "Back & Hinge",
+    "name": "Scapular Pull-Up",
+    "muscles": "Lower Traps & Shoulder Health",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Keep arms straight and depress shoulder blades away from ears.",
+    "note": ""
+  },
+  "belt_squat": {
+    "id": "belt_squat",
+    "category": "Legs",
+    "name": "Belt Squat",
+    "muscles": "Quads & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Zero spine load. Chest tall, drive knees out over toes, smooth control.",
+    "note": ""
+  },
+  "cable_belt_squat": {
+    "id": "cable_belt_squat",
+    "category": "Legs",
+    "name": "Cable Belt Squat",
+    "muscles": "Quads & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Attach dip belt to low pulley, keep torso upright, sit deep between heels.",
+    "note": ""
+  },
+  "back_squat": {
+    "id": "back_squat",
+    "category": "Legs",
+    "name": "Back Squat",
+    "muscles": "Quads, Glutes & Core",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Brace core before descent, break at hips and knees together, drive up.",
+    "note": ""
+  },
+  "high_bar_back_squat": {
+    "id": "high_bar_back_squat",
+    "category": "Legs",
+    "name": "High-Bar Back Squat",
+    "muscles": "Quads & Glutes",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Bar on upper traps, upright torso, knees track over toes.",
+    "note": ""
+  },
+  "low_bar_back_squat": {
+    "id": "low_bar_back_squat",
+    "category": "Legs",
+    "name": "Low-Bar Back Squat",
+    "muscles": "Posterior Chain, Glutes & Quads",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Bar across rear delts, sit back into hips, keep chest angle steady.",
+    "note": ""
+  },
+  "pause_squat": {
+    "id": "pause_squat",
+    "category": "Legs",
+    "name": "Pause Squat",
+    "muscles": "Quads, Glutes & Bottom Control",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Hold bottom position for 2 full seconds without relaxing tension.",
+    "note": ""
+  },
+  "pin_squat": {
+    "id": "pin_squat",
+    "category": "Legs",
+    "name": "Pin Squat",
+    "muscles": "Quads, Glutes & Concentric Drive",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Set safety pins at parallel, pause dead on pins, drive upward.",
+    "note": ""
+  },
+  "box_squat": {
+    "id": "box_squat",
+    "category": "Legs",
+    "name": "Box Squat",
+    "muscles": "Glutes, Hamstrings & Squat Depth",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Sit back lightly onto box, keep shins vertical, drive up explosively.",
+    "note": ""
+  },
+  "front_squat": {
+    "id": "front_squat",
+    "category": "Legs",
+    "name": "Front Squat",
+    "muscles": "Quads & Upper Back Posture",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Elbows high, torso vertical, sit straight down between heels.",
+    "note": ""
+  },
+  "goblet_squat": {
+    "id": "goblet_squat",
+    "category": "Legs",
+    "name": "Goblet Squat",
+    "muscles": "Quads, Glutes & Core",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 2.5,
+    "cue": "Hold dumbbell close to chest, elbows inside knees at bottom.",
+    "note": ""
+  },
+  "landmine_squat": {
+    "id": "landmine_squat",
+    "category": "Legs",
+    "name": "Landmine Squat",
+    "muscles": "Quads & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Hold barbell end at chest; natural arc keeps torso upright and comfortable.",
+    "note": ""
+  },
+  "hack_squat": {
+    "id": "hack_squat",
+    "category": "Legs",
+    "name": "Hack Squat",
+    "muscles": "Quads & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 70,
+    "increment": 10,
+    "cue": "Back flat against sled, place feet mid-platform, descend deep.",
+    "note": ""
+  },
+  "zercher_squat": {
+    "id": "zercher_squat",
+    "category": "Legs",
+    "name": "Zercher Squat",
+    "muscles": "Quads, Glutes & Upper Back",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Cradle bar in elbow creases; stay tall and brace hard.",
+    "note": ""
+  },
+  "cyclist_squat": {
+    "id": "cyclist_squat",
+    "category": "Legs",
+    "name": "Cyclist Squat",
+    "muscles": "Quads (Teardrop / VMO Focus)",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Heels elevated on wedge/plates, narrow stance, upright torso.",
+    "note": ""
+  },
+  "bulgarian_split_squat": {
+    "id": "bulgarian_split_squat",
+    "category": "Legs",
+    "name": "Bulgarian Split Squat",
+    "muscles": "Quads, Glutes & Balance",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Rear foot elevated on bench, drop back knee straight down, drive front heel.",
+    "note": ""
+  },
+  "split_squat": {
+    "id": "split_squat",
+    "category": "Legs",
+    "name": "Split Squat",
+    "muscles": "Quads & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Stationary lunge stance; sink straight down and push evenly through front foot.",
+    "note": ""
+  },
+  "front_foot_elevated_split_squat": {
+    "id": "front_foot_elevated_split_squat",
+    "category": "Legs",
+    "name": "Front-Foot-Elevated Split Squat",
+    "muscles": "Quads & Hip Mobility",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Front foot on low plate increases knee flexion and glute stretch.",
+    "note": ""
+  },
+  "reverse_lunge": {
+    "id": "reverse_lunge",
+    "category": "Legs",
+    "name": "Reverse Lunge",
+    "muscles": "Glutes & Quads",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Step backward softly, keep front shin vertical, drive back to standing.",
+    "note": ""
+  },
+  "walking_lunge": {
+    "id": "walking_lunge",
+    "category": "Legs",
+    "name": "Walking Lunge",
+    "muscles": "Quads, Glutes & Conditioning",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 14,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Controlled stride length, torso tall, smooth continuous steps.",
+    "note": ""
+  },
+  "forward_lunge": {
+    "id": "forward_lunge",
+    "category": "Legs",
+    "name": "Forward Lunge",
+    "muscles": "Quads & Deceleration Control",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Step forward softly and push forcefully back to starting stance.",
+    "note": ""
+  },
+  "lateral_lunge": {
+    "id": "lateral_lunge",
+    "category": "Legs",
+    "name": "Lateral Lunge",
+    "muscles": "Adductors, Glutes & Quads",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Step wide to side, sit hip back while keeping trailing leg straight.",
+    "note": ""
+  },
+  "curtsy_lunge": {
+    "id": "curtsy_lunge",
+    "category": "Legs",
+    "name": "Curtsy Lunge",
+    "muscles": "Glute Medius & Quads",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 14,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Step back and slightly across behind front leg; keep front knee aligned.",
+    "note": ""
+  },
+  "step_up": {
+    "id": "step_up",
+    "category": "Legs",
+    "name": "Step-Up",
+    "muscles": "Glutes & Quads",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Drive strictly through the top heel without pushing off the floor foot.",
+    "note": ""
+  },
+  "leg_press": {
+    "id": "leg_press",
+    "category": "Legs",
+    "name": "Leg Press",
+    "muscles": "Quads & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 90,
+    "increment": 10,
+    "cue": "Lower sled until knees reach 90\u00b0 without lower back lifting off pad.",
+    "note": ""
+  },
+  "single_leg_leg_press": {
+    "id": "single_leg_leg_press",
+    "category": "Legs",
+    "name": "Single-Leg Leg Press",
+    "muscles": "Quads & Glute Symmetry",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Place foot mid-sled, control descent, press evenly through whole foot.",
+    "note": ""
+  },
+  "leg_extension": {
+    "id": "leg_extension",
+    "category": "Legs",
+    "name": "Leg Extension",
+    "muscles": "Quads Isolation",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 40,
+    "increment": 5,
+    "cue": "Extend knees smoothly, squeeze quads at top, lower under 2-second control.",
+    "note": ""
+  },
+  "single_leg_cable_extension": {
+    "id": "single_leg_cable_extension",
+    "category": "Legs",
+    "name": "Single-Leg Cable Extension",
+    "muscles": "Quads Isolation",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Ankle cuff on low pulley; full knee extension and slow return.",
+    "note": ""
+  },
+  "lying_leg_curl": {
+    "id": "lying_leg_curl",
+    "category": "Legs",
+    "name": "Lying Leg Curl",
+    "muscles": "Hamstrings",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Keep hips pressed into pad as you curl heels toward glutes.",
+    "note": ""
+  },
+  "seated_leg_curl": {
+    "id": "seated_leg_curl",
+    "category": "Legs",
+    "name": "Seated Leg Curl",
+    "muscles": "Hamstrings (Lengthened)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 40,
+    "increment": 5,
+    "cue": "Lock thigh pad snug; pause at peak contraction.",
+    "note": ""
+  },
+  "single_leg_lying_curl": {
+    "id": "single_leg_lying_curl",
+    "category": "Legs",
+    "name": "Single-Leg Lying Curl",
+    "muscles": "Hamstrings",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Train one leg at a time to eliminate left-right strength imbalances.",
+    "note": ""
+  },
+  "nordic_hamstring_curl": {
+    "id": "nordic_hamstring_curl",
+    "category": "Legs",
+    "name": "Nordic Hamstring Curl",
+    "muscles": "Eccentric Hamstring Strength",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 8,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Lower torso toward floor as slowly as possible with hips extended.",
+    "note": ""
+  },
+  "assisted_nordic_curl": {
+    "id": "assisted_nordic_curl",
+    "category": "Legs",
+    "name": "Assisted Nordic Curl",
+    "muscles": "Hamstrings",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Use band or push-up assist at bottom to build eccentric control.",
+    "note": ""
+  },
+  "sliding_leg_curl": {
+    "id": "sliding_leg_curl",
+    "category": "Legs",
+    "name": "Sliding Leg Curl",
+    "muscles": "Hamstrings & Glutes",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Bridge hips up on sliders/towel, extend heels out slowly and pull back.",
+    "note": ""
+  },
+  "spanish_squat": {
+    "id": "spanish_squat",
+    "category": "Legs",
+    "name": "Spanish Squat",
+    "muscles": "Quads & Patellar Tendon Health",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Heavy strap behind knees; sit straight back with vertical shins.",
+    "note": ""
+  },
+  "sissy_squat": {
+    "id": "sissy_squat",
+    "category": "Legs",
+    "name": "Sissy Squat",
+    "muscles": "Quads Stretch",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Hold rack for balance, send knees forward while keeping hips extended.",
+    "note": ""
+  },
+  "wall_sit": {
+    "id": "wall_sit",
+    "category": "Legs",
+    "name": "Wall Sit",
+    "muscles": "Quads Endurance",
+    "sets": 3,
+    "minReps": 30,
+    "maxReps": 60,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hold\u2014knees at 90\u00b0, lower back pressed flat against wall.",
+    "note": ""
+  },
+  "hip_abduction_machine": {
+    "id": "hip_abduction_machine",
+    "category": "Legs",
+    "name": "Hip Abduction Machine",
+    "muscles": "Glute Medius & Outer Hips",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Push knees outward smoothly, pause 1 second, control return.",
+    "note": ""
+  },
+  "hip_adduction_machine": {
+    "id": "hip_adduction_machine",
+    "category": "Legs",
+    "name": "Hip Adduction Machine",
+    "muscles": "Inner Thighs / Adductors",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Squeeze pads together smoothly without jerking.",
+    "note": ""
+  },
+  "cable_hip_abduction": {
+    "id": "cable_hip_abduction",
+    "category": "Legs",
+    "name": "Cable Hip Abduction",
+    "muscles": "Glute Medius & Outer Hips",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Sweep ankle cuff out to side without leaning torso.",
+    "note": ""
+  },
+  "cable_hip_adduction": {
+    "id": "cable_hip_adduction",
+    "category": "Legs",
+    "name": "Cable Hip Adduction",
+    "muscles": "Inner Thighs / Adductors",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Pull leg smoothly across midline with upright posture.",
+    "note": ""
+  },
+  "cable_glute_kickback": {
+    "id": "cable_glute_kickback",
+    "category": "Legs",
+    "name": "Cable Glute Kickback",
+    "muscles": "Glutes",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Slight forward lean, extend leg backward squeezing glute at top.",
+    "note": ""
+  },
+  "banded_clamshell": {
+    "id": "banded_clamshell",
+    "category": "Legs",
+    "name": "Banded Clamshell",
+    "muscles": "Glute Medius & Hip Stability",
+    "sets": 3,
+    "minReps": 15,
+    "maxReps": 20,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Side-lying with knees bent; open top knee without rolling pelvis back.",
+    "note": ""
+  },
+  "seated_db_ohp": {
+    "id": "seated_db_ohp",
+    "category": "Shoulders",
+    "name": "Seated DB Overhead Press",
+    "muscles": "Shoulders & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Elbows slightly in front of shoulders; press straight overhead without arching.",
+    "note": ""
+  },
+  "standing_dumbbell_overhead_press": {
+    "id": "standing_dumbbell_overhead_press",
+    "category": "Shoulders",
+    "name": "Standing Dumbbell Overhead Press",
+    "muscles": "Shoulders, Triceps & Core",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Squeeze glutes and ribs down, press dumbbells straight overhead.",
+    "note": ""
+  },
+  "single_arm_dumbbell_press": {
+    "id": "single_arm_dumbbell_press",
+    "category": "Shoulders",
+    "name": "Single-Arm Dumbbell Press",
+    "muscles": "Shoulders & Obliques",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Press one dumbbell at a time while keeping ribcage stacked over pelvis.",
+    "note": ""
+  },
+  "overhead_press_barbell": {
+    "id": "overhead_press_barbell",
+    "category": "Shoulders",
+    "name": "Overhead Press (Barbell)",
+    "muscles": "Shoulders, Upper Chest & Core",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Brace core, move head slightly back as bar passes face, lock out overhead.",
+    "note": ""
+  },
+  "seated_barbell_overhead_press": {
+    "id": "seated_barbell_overhead_press",
+    "category": "Shoulders",
+    "name": "Seated Barbell Overhead Press",
+    "muscles": "Shoulders & Triceps",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Lower bar to chin/clavicle level, press vertically with stacked wrists.",
+    "note": ""
+  },
+  "push_press": {
+    "id": "push_press",
+    "category": "Shoulders",
+    "name": "Push Press",
+    "muscles": "Shoulders & Power",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Quick shallow knee dip, drive bar overhead with leg momentum.",
+    "note": ""
+  },
+  "arnold_press": {
+    "id": "arnold_press",
+    "category": "Shoulders",
+    "name": "Arnold Press",
+    "muscles": "All Three Deltoid Heads",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Start palms facing you, rotate smoothly to palms forward as you press.",
+    "note": ""
+  },
+  "landmine_press": {
+    "id": "landmine_press",
+    "category": "Shoulders",
+    "name": "Landmine Press",
+    "muscles": "Shoulders & Upper Chest",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Joint-friendly pressing arc; keep shoulder packed down.",
+    "note": ""
+  },
+  "half_kneeling_landmine_press": {
+    "id": "half_kneeling_landmine_press",
+    "category": "Shoulders",
+    "name": "Half-Kneeling Landmine Press",
+    "muscles": "Shoulders & Core Stability",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Kneel on same-side knee as pressing arm; brace glute and core.",
+    "note": ""
+  },
+  "z_press": {
+    "id": "z_press",
+    "category": "Shoulders",
+    "name": "Z-Press",
+    "muscles": "Strict Shoulders & Core",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Sit flat on floor with legs straight; zero leg drive allowed.",
+    "note": ""
+  },
+  "machine_shoulder_press": {
+    "id": "machine_shoulder_press",
+    "category": "Shoulders",
+    "name": "Machine Shoulder Press",
+    "muscles": "Shoulders & Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Adjust seat so handles start at ear/chin height; press smoothly.",
+    "note": ""
+  },
+  "dumbbell_lateral_raise": {
+    "id": "dumbbell_lateral_raise",
+    "category": "Shoulders",
+    "name": "Dumbbell Lateral Raise",
+    "muscles": "Side Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Lead with elbows slightly forward of torso up to shoulder height.",
+    "note": ""
+  },
+  "seated_dumbbell_lateral_raise": {
+    "id": "seated_dumbbell_lateral_raise",
+    "category": "Shoulders",
+    "name": "Seated Dumbbell Lateral Raise",
+    "muscles": "Strict Side Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 7.5,
+    "increment": 2.5,
+    "cue": "Seated position prevents hip momentum for pure shoulder isolation.",
+    "note": ""
+  },
+  "cable_lateral_raise": {
+    "id": "cable_lateral_raise",
+    "category": "Shoulders",
+    "name": "Cable Lateral Raise",
+    "muscles": "Side Delts (Constant Tension)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Run cable behind back or between legs; smooth control on the way down.",
+    "note": ""
+  },
+  "leaning_cable_lateral_raise": {
+    "id": "leaning_cable_lateral_raise",
+    "category": "Shoulders",
+    "name": "Leaning Cable Lateral Raise",
+    "muscles": "Side Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Hold rack and lean away slightly for a deeper side-delt stretch.",
+    "note": ""
+  },
+  "machine_lateral_raise": {
+    "id": "machine_lateral_raise",
+    "category": "Shoulders",
+    "name": "Machine Lateral Raise",
+    "muscles": "Side Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Press pads outward with elbows up to shoulder level.",
+    "note": ""
+  },
+  "dumbbell_front_raise": {
+    "id": "dumbbell_front_raise",
+    "category": "Shoulders",
+    "name": "Dumbbell Front Raise",
+    "muscles": "Front Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Raise dumbbells to eye level without swinging hips.",
+    "note": ""
+  },
+  "cable_front_raise": {
+    "id": "cable_front_raise",
+    "category": "Shoulders",
+    "name": "Cable Front Raise",
+    "muscles": "Front Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Pull rope or straight handle up to shoulder height with controlled lowering.",
+    "note": ""
+  },
+  "plate_front_raise": {
+    "id": "plate_front_raise",
+    "category": "Shoulders",
+    "name": "Plate Front Raise",
+    "muscles": "Front Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 5,
+    "cue": "Hold plate at 3 and 9 o'clock; raise smoothly to eye level.",
+    "note": ""
+  },
+  "barbell_upright_row": {
+    "id": "barbell_upright_row",
+    "category": "Shoulders",
+    "name": "Barbell Upright Row",
+    "muscles": "Side Delts & Upper Traps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Hands slightly wider than shoulders; pull elbows up to chest level.",
+    "note": ""
+  },
+  "dumbbell_upright_row": {
+    "id": "dumbbell_upright_row",
+    "category": "Shoulders",
+    "name": "Dumbbell Upright Row",
+    "muscles": "Side Delts & Upper Traps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Pull dumbbells up along torso leading with elbows to chest height.",
+    "note": ""
+  },
+  "cable_upright_row": {
+    "id": "cable_upright_row",
+    "category": "Shoulders",
+    "name": "Cable Upright Row",
+    "muscles": "Side Delts & Traps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Use rope or EZ attachment; keep wrists neutral and elbows high.",
+    "note": ""
+  },
+  "cuban_press": {
+    "id": "cuban_press",
+    "category": "Shoulders",
+    "name": "Cuban Press",
+    "muscles": "Rotator Cuff & Rear/Side Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 12,
+    "weight": 7.5,
+    "increment": 2.5,
+    "cue": "Upright row, externally rotate forearms up, then press overhead.",
+    "note": ""
+  },
+  "incline_y_raise": {
+    "id": "incline_y_raise",
+    "category": "Shoulders",
+    "name": "Incline Y-Raise",
+    "muscles": "Lower Traps & Rear/Side Delts",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 7.5,
+    "increment": 2.5,
+    "cue": "Chest on incline bench, raise thumbs up in a Y shape.",
+    "note": ""
+  },
+  "lu_raise": {
+    "id": "lu_raise",
+    "category": "Shoulders",
+    "name": "Lu Raise",
+    "muscles": "Full Shoulder Mobility & Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 7.5,
+    "increment": 2.5,
+    "cue": "Lateral raise smoothly continuing all the way overhead.",
+    "note": ""
+  },
+  "cable_external_rotation": {
+    "id": "cable_external_rotation",
+    "category": "Shoulders",
+    "name": "Cable External Rotation",
+    "muscles": "Rotator Cuff & Shoulder Health",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 5,
+    "increment": 2.5,
+    "cue": "Pin elbow to ribcage with towel; rotate forearm outward slowly.",
+    "note": ""
+  },
+  "pike_push_up": {
+    "id": "pike_push_up",
+    "category": "Shoulders",
+    "name": "Pike Push-Up",
+    "muscles": "Shoulders & Triceps",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Hips high in inverted V, lower crown of head forward of hands.",
+    "note": ""
+  },
+  "dumbbell_bicep_curl": {
+    "id": "dumbbell_bicep_curl",
+    "category": "Arms",
+    "name": "Dumbbell Bicep Curl",
+    "muscles": "Biceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Keep elbows pinned at sides; curl with supinated wrists and slow descent.",
+    "note": ""
+  },
+  "alternating_dumbbell_curl": {
+    "id": "alternating_dumbbell_curl",
+    "category": "Arms",
+    "name": "Alternating Dumbbell Curl",
+    "muscles": "Biceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Alternate arms with zero torso sway; rotate pinky up at top.",
+    "note": ""
+  },
+  "incline_dumbbell_curl": {
+    "id": "incline_dumbbell_curl",
+    "category": "Arms",
+    "name": "Incline Dumbbell Curl",
+    "muscles": "Biceps (Long Head Stretch)",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Sit back on 45\u201360\u00b0 bench, let arms hang behind torso before curling.",
+    "note": ""
+  },
+  "hammer_curl": {
+    "id": "hammer_curl",
+    "category": "Arms",
+    "name": "Hammer Curl",
+    "muscles": "Brachialis, Biceps & Forearms",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Neutral thumbs-up grip throughout; great elbow-friendly curl.",
+    "note": ""
+  },
+  "cross_body_hammer_curl": {
+    "id": "cross_body_hammer_curl",
+    "category": "Arms",
+    "name": "Cross-Body Hammer Curl",
+    "muscles": "Brachialis & Biceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Curl dumbbell across toward opposite shoulder.",
+    "note": ""
+  },
+  "barbell_curl": {
+    "id": "barbell_curl",
+    "category": "Arms",
+    "name": "Barbell Curl",
+    "muscles": "Biceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Shoulder-width underhand grip, keep elbows tucked, lower under control.",
+    "note": ""
+  },
+  "ez_bar_curl": {
+    "id": "ez_bar_curl",
+    "category": "Arms",
+    "name": "EZ-Bar Curl",
+    "muscles": "Biceps & Forearms",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Angled grip reduces wrist strain while loading biceps heavily.",
+    "note": ""
+  },
+  "cable_bicep_curl": {
+    "id": "cable_bicep_curl",
+    "category": "Arms",
+    "name": "Cable Bicep Curl",
+    "muscles": "Biceps (Constant Tension)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Keep elbows locked in place; squeeze hard at top.",
+    "note": ""
+  },
+  "rope_hammer_curl": {
+    "id": "rope_hammer_curl",
+    "category": "Arms",
+    "name": "Rope Hammer Curl",
+    "muscles": "Brachialis & Forearms",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Pull rope ends apart slightly at peak contraction.",
+    "note": ""
+  },
+  "preacher_curl": {
+    "id": "preacher_curl",
+    "category": "Arms",
+    "name": "Preacher Curl",
+    "muscles": "Biceps (Short Head)",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 25,
+    "increment": 2.5,
+    "cue": "Rest upper arms flat on pad; avoid snapping elbows at bottom.",
+    "note": ""
+  },
+  "spider_curl": {
+    "id": "spider_curl",
+    "category": "Arms",
+    "name": "Spider Curl",
+    "muscles": "Biceps Peak",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Chest supported on incline bench with arms hanging straight down.",
+    "note": ""
+  },
+  "concentration_curl": {
+    "id": "concentration_curl",
+    "category": "Arms",
+    "name": "Concentration Curl",
+    "muscles": "Biceps Peak",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Brace elbow against inner thigh for strict isolation.",
+    "note": ""
+  },
+  "bayesian_cable_curl": {
+    "id": "bayesian_cable_curl",
+    "category": "Arms",
+    "name": "Bayesian Cable Curl",
+    "muscles": "Biceps (Stretched Position)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Face away from low pulley so arm starts behind torso.",
+    "note": ""
+  },
+  "zottman_curl": {
+    "id": "zottman_curl",
+    "category": "Arms",
+    "name": "Zottman Curl",
+    "muscles": "Biceps & Forearms",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Curl palms-up, rotate to palms-down at top, lower slowly.",
+    "note": ""
+  },
+  "reverse_curl": {
+    "id": "reverse_curl",
+    "category": "Arms",
+    "name": "Reverse Curl",
+    "muscles": "Brachioradialis & Forearms",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 2.5,
+    "cue": "Overhand grip; keep wrists flat and control the lowering.",
+    "note": ""
+  },
+  "triceps_rope_pushdown": {
+    "id": "triceps_rope_pushdown",
+    "category": "Arms",
+    "name": "Triceps Rope Pushdown",
+    "muscles": "Triceps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Pin elbows to ribs, spread rope ends apart at bottom lockout.",
+    "note": ""
+  },
+  "straight_bar_triceps_pushdown": {
+    "id": "straight_bar_triceps_pushdown",
+    "category": "Arms",
+    "name": "Straight-Bar Triceps Pushdown",
+    "muscles": "Triceps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 30,
+    "increment": 5,
+    "cue": "Press bar down smoothly to full elbow extension.",
+    "note": ""
+  },
+  "single_arm_cable_pushdown": {
+    "id": "single_arm_cable_pushdown",
+    "category": "Arms",
+    "name": "Single-Arm Cable Pushdown",
+    "muscles": "Triceps",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Extend elbow cleanly while keeping shoulder stationary.",
+    "note": ""
+  },
+  "overhead_cable_triceps_extension": {
+    "id": "overhead_cable_triceps_extension",
+    "category": "Arms",
+    "name": "Overhead Cable Triceps Extension",
+    "muscles": "Triceps (Long Head)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 20,
+    "increment": 5,
+    "cue": "Face away from pulley, stretch elbows behind head, extend cleanly.",
+    "note": ""
+  },
+  "dumbbell_overhead_triceps_extension": {
+    "id": "dumbbell_overhead_triceps_extension",
+    "category": "Arms",
+    "name": "Dumbbell Overhead Triceps Extension",
+    "muscles": "Triceps (Long Head)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Hold one dumbbell with both hands overhead; keep elbows pointed up.",
+    "note": ""
+  },
+  "single_arm_overhead_db_extension": {
+    "id": "single_arm_overhead_db_extension",
+    "category": "Arms",
+    "name": "Single-Arm Overhead DB Extension",
+    "muscles": "Triceps (Long Head)",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Lower dumbbell behind opposite shoulder and extend smoothly.",
+    "note": ""
+  },
+  "skull_crusher_ez_bar": {
+    "id": "skull_crusher_ez_bar",
+    "category": "Arms",
+    "name": "Skull Crusher (EZ-Bar)",
+    "muscles": "Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 30,
+    "increment": 5,
+    "cue": "Lower bar toward forehead/crown with upper arms angled slightly back.",
+    "note": ""
+  },
+  "dumbbell_skull_crusher": {
+    "id": "dumbbell_skull_crusher",
+    "category": "Arms",
+    "name": "Dumbbell Skull Crusher",
+    "muscles": "Triceps",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 12.5,
+    "increment": 2.5,
+    "cue": "Neutral grip lowers dumbbells beside ears; joint-friendly on elbows.",
+    "note": ""
+  },
+  "triceps_dip": {
+    "id": "triceps_dip",
+    "category": "Arms",
+    "name": "Triceps Dip",
+    "muscles": "Triceps & Chest",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Upright torso keeps emphasis on triceps; lock out smoothly.",
+    "note": ""
+  },
+  "bench_dip": {
+    "id": "bench_dip",
+    "category": "Arms",
+    "name": "Bench Dip",
+    "muscles": "Triceps & Front Delts",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Hands on bench edge, keep back close to bench as you lower.",
+    "note": ""
+  },
+  "triceps_kickback": {
+    "id": "triceps_kickback",
+    "category": "Arms",
+    "name": "Triceps Kickback",
+    "muscles": "Triceps Lockout",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Keep upper arm parallel to floor and extend forearm fully.",
+    "note": ""
+  },
+  "jm_press": {
+    "id": "jm_press",
+    "category": "Arms",
+    "name": "JM Press",
+    "muscles": "Triceps & Bench Lockout",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Hybrid close-grip press and skull crusher to chin/neck level.",
+    "note": ""
+  },
+  "diamond_push_up": {
+    "id": "diamond_push_up",
+    "category": "Arms",
+    "name": "Diamond Push-Up",
+    "muscles": "Triceps & Inner Chest",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Hands close under chest forming a diamond; keep elbows tucked.",
+    "note": ""
+  },
+  "ab_wheel_rollout": {
+    "id": "ab_wheel_rollout",
+    "category": "Core",
+    "name": "Ab Wheel Rollout",
+    "muscles": "Deep Core & Anti-Extension",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Tuck pelvis slightly, roll out only as far as lower back stays flat.",
+    "note": ""
+  },
+  "kneeling_ab_wheel_rollout": {
+    "id": "kneeling_ab_wheel_rollout",
+    "category": "Core",
+    "name": "Kneeling Ab Wheel Rollout",
+    "muscles": "Abs & Lats",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Brace abs hard and pull wheel back using lats and core.",
+    "note": ""
+  },
+  "plank": {
+    "id": "plank",
+    "category": "Core",
+    "name": "Plank",
+    "muscles": "Transverse Abdominis & Stability",
+    "sets": 3,
+    "minReps": 30,
+    "maxReps": 60,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hold\u2014squeeze glutes and pull elbows toward toes.",
+    "note": ""
+  },
+  "rkc_plank": {
+    "id": "rkc_plank",
+    "category": "Core",
+    "name": "RKC Plank",
+    "muscles": "High-Tension Core Bracing",
+    "sets": 3,
+    "minReps": 15,
+    "maxReps": 30,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hold\u2014maximum glute and quad contraction for deep ab tension.",
+    "note": ""
+  },
+  "side_plank": {
+    "id": "side_plank",
+    "category": "Core",
+    "name": "Side Plank",
+    "muscles": "Obliques & Lateral Hip",
+    "sets": 3,
+    "minReps": 25,
+    "maxReps": 45,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hold per side\u2014stack hips and lift bottom waist.",
+    "note": ""
+  },
+  "hanging_knee_raise": {
+    "id": "hanging_knee_raise",
+    "category": "Core",
+    "name": "Hanging Knee Raise",
+    "muscles": "Lower Abs & Hip Flexors",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Curl pelvis upward at top rather than just swinging knees.",
+    "note": ""
+  },
+  "hanging_leg_raise": {
+    "id": "hanging_leg_raise",
+    "category": "Core",
+    "name": "Hanging Leg Raise",
+    "muscles": "Abs & Core Control",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Controlled raise without swinging; lower slowly.",
+    "note": ""
+  },
+  "captain_s_chair_leg_raise": {
+    "id": "captain_s_chair_leg_raise",
+    "category": "Core",
+    "name": "Captain's Chair Leg Raise",
+    "muscles": "Lower Abs",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Press lower back into pad and curl knees/legs upward.",
+    "note": ""
+  },
+  "dragon_flag": {
+    "id": "dragon_flag",
+    "category": "Core",
+    "name": "Dragon Flag",
+    "muscles": "Full Anterior Core",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 8,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Keep body rigid from shoulders to toes as you lower under control.",
+    "note": ""
+  },
+  "dragon_flag_negative": {
+    "id": "dragon_flag_negative",
+    "category": "Core",
+    "name": "Dragon Flag Negative",
+    "muscles": "Anterior Core Control",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 6,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Lower straight body as slowly as possible from top candlestick.",
+    "note": ""
+  },
+  "kneeling_cable_crunch": {
+    "id": "kneeling_cable_crunch",
+    "category": "Core",
+    "name": "Kneeling Cable Crunch",
+    "muscles": "Rectus Abdominis",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Keep hips stationary and curl ribs down toward pelvis.",
+    "note": ""
+  },
+  "weighted_sit_up": {
+    "id": "weighted_sit_up",
+    "category": "Core",
+    "name": "Weighted Sit-Up",
+    "muscles": "Upper & Lower Abs",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Hold plate at chest, curl torso smoothly without yanking neck.",
+    "note": ""
+  },
+  "decline_sit_up": {
+    "id": "decline_sit_up",
+    "category": "Core",
+    "name": "Decline Sit-Up",
+    "muscles": "Rectus Abdominis",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Control the descent vertebra by vertebra.",
+    "note": ""
+  },
+  "dead_bug": {
+    "id": "dead_bug",
+    "category": "Core",
+    "name": "Dead Bug",
+    "muscles": "Deep Core & Spine Stability",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 16,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Press lower back gently into mat as opposite arm and leg extend.",
+    "note": ""
+  },
+  "bird_dog": {
+    "id": "bird_dog",
+    "category": "Core",
+    "name": "Bird-Dog",
+    "muscles": "Core, Glutes & Spinal Control",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 16,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Reach long through heel and fingertips without shifting hips.",
+    "note": ""
+  },
+  "pallof_press": {
+    "id": "pallof_press",
+    "category": "Core",
+    "name": "Pallof Press",
+    "muscles": "Obliques & Anti-Rotation",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 5,
+    "cue": "Stand sideways to cable, press handle straight out and resist twist.",
+    "note": ""
+  },
+  "half_kneeling_pallof_press": {
+    "id": "half_kneeling_pallof_press",
+    "category": "Core",
+    "name": "Half-Kneeling Pallof Press",
+    "muscles": "Obliques & Hip Stability",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 5,
+    "cue": "Kneel tall with glutes engaged; resist cable pull cleanly.",
+    "note": ""
+  },
+  "cable_woodchopper": {
+    "id": "cable_woodchopper",
+    "category": "Core",
+    "name": "Cable Woodchopper",
+    "muscles": "Obliques & Rotational Power",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 20,
+    "increment": 5,
+    "cue": "Rotate through ribcage and hips while keeping arms extended.",
+    "note": ""
+  },
+  "russian_twist": {
+    "id": "russian_twist",
+    "category": "Core",
+    "name": "Russian Twist",
+    "muscles": "Obliques",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Lean back slightly with tall spine, rotate ribcage side to side.",
+    "note": ""
+  },
+  "reverse_crunch": {
+    "id": "reverse_crunch",
+    "category": "Core",
+    "name": "Reverse Crunch",
+    "muscles": "Lower Abs",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Curl hips smoothly off mat and lower slowly.",
+    "note": ""
+  },
+  "bicycle_crunch": {
+    "id": "bicycle_crunch",
+    "category": "Core",
+    "name": "Bicycle Crunch",
+    "muscles": "Obliques & Rectus Abdominis",
+    "sets": 3,
+    "minReps": 15,
+    "maxReps": 24,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Slow controlled tempo bringing shoulder toward opposite knee.",
+    "note": ""
+  },
+  "hollow_body_hold": {
+    "id": "hollow_body_hold",
+    "category": "Core",
+    "name": "Hollow Body Hold",
+    "muscles": "Deep Core Bracing",
+    "sets": 3,
+    "minReps": 20,
+    "maxReps": 40,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hold\u2014lower back glued to floor, arms and legs extended.",
+    "note": ""
+  },
+  "v_up": {
+    "id": "v_up",
+    "category": "Core",
+    "name": "V-Up",
+    "muscles": "Full Core",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 15,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Fold torso and straight legs together smoothly at the top.",
+    "note": ""
+  },
+  "copenhagen_plank": {
+    "id": "copenhagen_plank",
+    "category": "Core",
+    "name": "Copenhagen Plank",
+    "muscles": "Adductors & Obliques",
+    "sets": 3,
+    "minReps": 20,
+    "maxReps": 35,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hold per side\u2014top leg supported on bench, hips lifted.",
+    "note": ""
+  },
+  "suitcase_carry": {
+    "id": "suitcase_carry",
+    "category": "Core",
+    "name": "Suitcase Carry",
+    "muscles": "Obliques & Grip",
+    "sets": 3,
+    "minReps": 30,
+    "maxReps": 45,
+    "weight": 25,
+    "increment": 5,
+    "cue": "Seconds walk per side\u2014hold one dumbbell without leaning sideways.",
+    "note": ""
+  },
+  "standing_calf_raise": {
+    "id": "standing_calf_raise",
+    "category": "Calves & Grip",
+    "name": "Standing Calf Raise",
+    "muscles": "Gastrocnemius & Ankles",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Full stretch at bottom, pause 1 second on tiptoes at top.",
+    "note": ""
+  },
+  "seated_calf_raise": {
+    "id": "seated_calf_raise",
+    "category": "Calves & Grip",
+    "name": "Seated Calf Raise",
+    "muscles": "Soleus & Lower Calves",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Bent knees target deeper soleus muscle; slow full range.",
+    "note": ""
+  },
+  "single_leg_calf_raise": {
+    "id": "single_leg_calf_raise",
+    "category": "Calves & Grip",
+    "name": "Single-Leg Calf Raise",
+    "muscles": "Calves & Ankle Stability",
+    "sets": 3,
+    "minReps": 10,
+    "maxReps": 15,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Hold dumbbell in one hand, use rack lightly for balance.",
+    "note": ""
+  },
+  "donkey_calf_raise": {
+    "id": "donkey_calf_raise",
+    "category": "Calves & Grip",
+    "name": "Donkey Calf Raise",
+    "muscles": "Gastrocnemius Stretch",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Hinged torso puts calves on deep stretch at bottom of every rep.",
+    "note": ""
+  },
+  "leg_press_calf_press": {
+    "id": "leg_press_calf_press",
+    "category": "Calves & Grip",
+    "name": "Leg Press Calf Press",
+    "muscles": "Calves",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 90,
+    "increment": 10,
+    "cue": "Balls of feet on bottom edge of sled; keep knees unlocked.",
+    "note": ""
+  },
+  "tibialis_raise": {
+    "id": "tibialis_raise",
+    "category": "Calves & Grip",
+    "name": "Tibialis Raise",
+    "muscles": "Shins & Knee Resilience",
+    "sets": 3,
+    "minReps": 15,
+    "maxReps": 20,
+    "weight": 0,
+    "increment": 2.5,
+    "cue": "Lean back against wall and pull toes strongly toward shins.",
+    "note": ""
+  },
+  "farmer_s_walk": {
+    "id": "farmer_s_walk",
+    "category": "Calves & Grip",
+    "name": "Farmer's Walk",
+    "muscles": "Grip, Traps & Core",
+    "sets": 3,
+    "minReps": 30,
+    "maxReps": 45,
+    "weight": 30,
+    "increment": 5,
+    "cue": "Seconds walk\u2014tall posture, heavy dumbbells at sides.",
+    "note": ""
+  },
+  "dumbbell_hold": {
+    "id": "dumbbell_hold",
+    "category": "Calves & Grip",
+    "name": "Dumbbell Hold",
+    "muscles": "Crush Grip & Forearms",
+    "sets": 3,
+    "minReps": 30,
+    "maxReps": 60,
+    "weight": 35,
+    "increment": 5,
+    "cue": "Seconds hold\u2014squeeze handles hard with shoulders packed down.",
+    "note": ""
+  },
+  "plate_pinch_hold": {
+    "id": "plate_pinch_hold",
+    "category": "Calves & Grip",
+    "name": "Plate Pinch Hold",
+    "muscles": "Thumb & Pinch Grip",
+    "sets": 3,
+    "minReps": 20,
+    "maxReps": 45,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Seconds hold\u2014pinch two smooth plates together at sides.",
+    "note": ""
+  },
+  "dead_hang": {
+    "id": "dead_hang",
+    "category": "Calves & Grip",
+    "name": "Dead Hang",
+    "muscles": "Grip & Shoulder Decompression",
+    "sets": 3,
+    "minReps": 30,
+    "maxReps": 60,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hang\u2014relax shoulders and let spine decompress.",
+    "note": ""
+  },
+  "towel_dead_hang": {
+    "id": "towel_dead_hang",
+    "category": "Calves & Grip",
+    "name": "Towel Dead Hang",
+    "muscles": "Grip & Forearm Strength",
+    "sets": 3,
+    "minReps": 15,
+    "maxReps": 40,
+    "weight": 0,
+    "increment": 5,
+    "cue": "Seconds hang\u2014grip towels draped over pull-up bar.",
+    "note": ""
+  },
+  "barbell_wrist_curl": {
+    "id": "barbell_wrist_curl",
+    "category": "Calves & Grip",
+    "name": "Barbell Wrist Curl",
+    "muscles": "Forearm Flexors",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 20,
+    "increment": 2.5,
+    "cue": "Forearms resting on bench, curl bar with wrists.",
+    "note": ""
+  },
+  "reverse_barbell_wrist_curl": {
+    "id": "reverse_barbell_wrist_curl",
+    "category": "Calves & Grip",
+    "name": "Reverse Barbell Wrist Curl",
+    "muscles": "Forearm Extensors",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Overhand grip; great balance for elbow and grip health.",
+    "note": ""
+  },
+  "dumbbell_wrist_curl": {
+    "id": "dumbbell_wrist_curl",
+    "category": "Calves & Grip",
+    "name": "Dumbbell Wrist Curl",
+    "muscles": "Forearm Flexors",
+    "sets": 3,
+    "minReps": 12,
+    "maxReps": 20,
+    "weight": 10,
+    "increment": 2.5,
+    "cue": "Full finger-roll stretch at bottom, curl wrist up smoothly.",
+    "note": ""
+  },
+  "power_clean": {
+    "id": "power_clean",
+    "category": "Olympic",
+    "name": "Power Clean",
+    "muscles": "Full-Body Explosive Power",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 6,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Explosive hip extension, fast elbows onto front rack.",
+    "note": ""
+  },
+  "hang_power_clean": {
+    "id": "hang_power_clean",
+    "category": "Olympic",
+    "name": "Hang Power Clean",
+    "muscles": "Hips, Traps & Power",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 6,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Start from mid-thigh hinge, drive hips and catch in quarter squat.",
+    "note": ""
+  },
+  "squat_clean": {
+    "id": "squat_clean",
+    "category": "Olympic",
+    "name": "Squat Clean",
+    "muscles": "Full-Body Strength & Mobility",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 5,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Catch bar in full front squat and stand tall.",
+    "note": ""
+  },
+  "hang_squat_clean": {
+    "id": "hang_squat_clean",
+    "category": "Olympic",
+    "name": "Hang Squat Clean",
+    "muscles": "Explosive Pull & Front Squat",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 5,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Accelerate from mid-thigh and pull yourself under into front squat.",
+    "note": ""
+  },
+  "clean_jerk": {
+    "id": "clean_jerk",
+    "category": "Olympic",
+    "name": "Clean & Jerk",
+    "muscles": "Total-Body Power",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 5,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Clean to shoulders, dip and drive overhead into split or power catch.",
+    "note": ""
+  },
+  "power_snatch": {
+    "id": "power_snatch",
+    "category": "Olympic",
+    "name": "Power Snatch",
+    "muscles": "Explosive Posterior Chain & Shoulders",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 5,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Wide grip, keep bar close, punch overhead into athletic catch.",
+    "note": ""
+  },
+  "hang_power_snatch": {
+    "id": "hang_power_snatch",
+    "category": "Olympic",
+    "name": "Hang Power Snatch",
+    "muscles": "Upper Back & Hip Snap",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 6,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Hinge from above knees, accelerate vertically overhead.",
+    "note": ""
+  },
+  "squat_snatch": {
+    "id": "squat_snatch",
+    "category": "Olympic",
+    "name": "Squat Snatch",
+    "muscles": "Full-Body Mobility & Power",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 5,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Catch bar overhead in deep squat and stand up balanced.",
+    "note": ""
+  },
+  "clean_pull": {
+    "id": "clean_pull",
+    "category": "Olympic",
+    "name": "Clean Pull",
+    "muscles": "Posterior Chain & Triple Extension",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 6,
+    "weight": 75,
+    "increment": 5,
+    "cue": "Drive through floor and shrug forcefully at top without catching.",
+    "note": ""
+  },
+  "snatch_pull": {
+    "id": "snatch_pull",
+    "category": "Olympic",
+    "name": "Snatch Pull",
+    "muscles": "Upper Back & Explosive Extension",
+    "sets": 3,
+    "minReps": 4,
+    "maxReps": 6,
+    "weight": 65,
+    "increment": 5,
+    "cue": "Wide grip pull keeping bar close to torso through hip extension.",
+    "note": ""
+  },
+  "overhead_squat": {
+    "id": "overhead_squat",
+    "category": "Olympic",
+    "name": "Overhead Squat",
+    "muscles": "Core, Shoulders & Squat Mobility",
+    "sets": 3,
+    "minReps": 5,
+    "maxReps": 8,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Active shoulders pressing bar up while sitting deep into squat.",
+    "note": ""
+  },
+  "push_jerk": {
+    "id": "push_jerk",
+    "category": "Olympic",
+    "name": "Push Jerk",
+    "muscles": "Overhead Power & Footwork",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 6,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Dip, drive bar up, and drop underneath into a quarter squat.",
+    "note": ""
+  },
+  "split_jerk": {
+    "id": "split_jerk",
+    "category": "Olympic",
+    "name": "Split Jerk",
+    "muscles": "Overhead Stability & Power",
+    "sets": 3,
+    "minReps": 3,
+    "maxReps": 5,
+    "weight": 55,
+    "increment": 5,
+    "cue": "Drive bar overhead while splitting feet cleanly front and back.",
+    "note": ""
+  },
+  "barbell_thruster": {
+    "id": "barbell_thruster",
+    "category": "Olympic",
+    "name": "Barbell Thruster",
+    "muscles": "Legs, Shoulders & Conditioning",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Front squat smoothly directly into an overhead press.",
+    "note": ""
+  },
+  "dumbbell_thruster": {
+    "id": "dumbbell_thruster",
+    "category": "Olympic",
+    "name": "Dumbbell Thruster",
+    "muscles": "Legs, Shoulders & Conditioning",
+    "sets": 3,
+    "minReps": 8,
+    "maxReps": 12,
+    "weight": 15,
+    "increment": 2.5,
+    "cue": "Use leg drive out of the squat to launch dumbbells overhead.",
+    "note": ""
+  },
+  "barbell_high_pull": {
+    "id": "barbell_high_pull",
+    "category": "Olympic",
+    "name": "Barbell High Pull",
+    "muscles": "Traps, Shoulders & Hip Drive",
+    "sets": 3,
+    "minReps": 6,
+    "maxReps": 10,
+    "weight": 45,
+    "increment": 5,
+    "cue": "Explosive hip pop leading elbows high and outside.",
+    "note": ""
+  }
+};
+
+    const EXERCISE_CATEGORIES = [
+      'All',
+      'Legs',
+      'Chest',
+      'Back & Hinge',
+      'Shoulders',
+      'Arms',
+      'Core',
+      'Calves & Grip',
+      'Olympic'
+    ];
+
+    const DEFAULT_STATE = {
+      activeTab: 'lift_a',
+      restSeconds: 90,
+      motivationalPopups: true,
+      dismissedInstall: false,
+      workouts: {
+        lift_a: ['belt_squat', 'incline_db_press', 'lat_pulldown'],
+        lift_b: ['rdl', 'seated_db_ohp', 'seated_cable_row']
+      },
+      exercises: structuredClone(EXERCISE_LIBRARY),
+      draftSets: {},
+      draftWarmups: {},
+      pilates: {
+        pilates_a: {
+          id: 'pilates_a',
+          title: 'Pilates A: Core & Abs',
+          subtitle: 'Session 1 of 2 • Deep Core & Spinal Mobility (~23 min)',
+          videoId: 'dF2dXejdKHM',
+          description: 'Slower-paced mat flow focused on transverse abdominis bracing, controlled breathing, and spinal decompression—ideal after RDL day.',
+          offlineCues: [
+            '1. Pelvic Curl / Shoulder Bridge (3 min) — articulate vertebra by vertebra.',
+            '2. Toe Taps & Dead Bug Variations (5 min) — keep lower ribs heavy on mat.',
+            '3. Single-Leg & Double-Leg Stretch (5 min) — exhale as legs extend.',
+            '4. Criss-Cross Oblique Twists (4 min) — rotate ribcage, not just elbows.',
+            '5. Swan Prep & Child’s Pose Release (5 min) — lengthen hip flexors and spine.'
+          ]
+        },
+        pilates_b: {
+          id: 'pilates_b',
+          title: 'Pilates B: Glutes & Hips',
+          subtitle: 'Session 2 of 2 • No-Squat Lateral Hip Stability (~22 min)',
+          videoId: 'XDt6xS3dI60',
+          description: 'Targets glute medius, outer hips, and pelvic stability without extra squatting—keeps knees and quads fresh for Belt Squat day.',
+          offlineCues: [
+            '1. Glute Bridge & Single-Leg Pulse (5 min) — level pelvis throughout.',
+            '2. Side-Lying Leg Lifts & Circles (6 min) — lengthen top waist off mat.',
+            '3. Clamshells & Internal/External Rotation (4 min) — slow tempo.',
+            '4. Quadruped Kickbacks & Fire Hydrants (4 min) — brace deep core.',
+            '5. Figure-4 & Mermaid Stretch (3 min) — release outer glutes and side body.'
+          ]
+        },
+        pilates_full: {
+          id: 'pilates_full',
+          title: 'Pilates Full-Body (Busy Week)',
+          subtitle: '1x Weekly Alternative • Counts as Pilates 1 & 2 (~26 min)',
+          videoId: 'NyP_waVgL1w',
+          description: 'Use this when your week is busy and you only have time for one Pilates session—covers core, posture, hips, and full-body mobility in one go.',
+          offlineCues: [
+            '1. Breathwork & Spine Roll-Downs (4 min) — mobilize thoracic spine.',
+            '2. Supine Core Series (6 min) — hundred prep, single-leg stretch, bridges.',
+            '3. Side-Lying Hip & Waist Series (6 min) — controlled leg sweeps.',
+            '4. Prone Back Extension & Swimming (5 min) — strengthen postural upper back.',
+            '5. Full-Body Stretch & Decompression (5 min).'
+          ]
+        }
+      },
+      history: []
+    };
+
+    let state = structuredClone(DEFAULT_STATE);
+    let persistentGranted = false;
+    let timerInterval = null;
+    let timerRemaining = 0;
+    let lastQuoteIdx = -1;
+    let audioCtx = null;
+
+    // Exercise Picker Modal State
+    let pickerTargetWorkout = 'lift_a';
+    let pickerTargetIndex = 0;
+    let pickerActiveCategory = 'All';
+
+    function getRandomQuote() {
+      if (MOTIVATIONAL_QUOTES.length <= 1) return MOTIVATIONAL_QUOTES[0];
+      let idx;
+      do {
+        idx = Math.floor(Math.random() * MOTIVATIONAL_QUOTES.length);
+      } while (idx === lastQuoteIdx);
+      lastQuoteIdx = idx;
+      return MOTIVATIONAL_QUOTES[idx];
+    }
+
+    function triggerMotivationalQuote(force = false) {
+      if (!force && !state.motivationalPopups) return;
+      const toast = document.getElementById('quote-toast');
+      document.getElementById('quote-toast-text').textContent = getRandomQuote();
+      toast.classList.add('show');
+    }
+
+    function hideQuoteToast() {
+      document.getElementById('quote-toast').classList.remove('show');
+    }
+
+    // Wire static 180x180 PNG Goose Icon into Web App Manifest
+    function setupAppIconsAndManifest() {
+      const pngUrl = document.getElementById('apple-touch-icon').href;
+      const manifest = {
+        name: 'BuffLili — Strength & Pilates',
+        short_name: 'BuffLili',
+        start_url: '.',
+        display: 'standalone',
+        background_color: '#FAF8F5',
+        theme_color: '#FAF8F5',
+        icons: [
+          { src: pngUrl, sizes: '180x180', type: 'image/png', purpose: 'any maskable' }
+        ]
+      };
+      const manifestUrl = 'data:application/manifest+json;charset=utf-8,' + encodeURIComponent(JSON.stringify(manifest));
+      document.getElementById('manifest-link').href = manifestUrl;
+    }
+
+    // IndexedDB Mirror Helpers
+    function openVaultDB() {
+      return new Promise((resolve, reject) => {
+        if (!window.indexedDB) return reject('No IndexedDB');
+        const req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(DB_STORE)) {
+            db.createObjectStore(DB_STORE);
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function readFromIDB() {
+      try {
+        const db = await openVaultDB();
+        return await new Promise((resolve) => {
+          const tx = db.transaction(DB_STORE, 'readonly');
+          const req = tx.objectStore(DB_STORE).get('state');
+          req.onsuccess = () => resolve(req.result || null);
+          req.onerror = () => resolve(null);
+        });
+      } catch {
+        return null;
+      }
+    }
+
+    async function writeToIDB(data) {
+      try {
+        const db = await openVaultDB();
+        await new Promise((resolve) => {
+          const tx = db.transaction(DB_STORE, 'readwrite');
+          tx.objectStore(DB_STORE).put(data, 'state');
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        });
+      } catch {}
+    }
+
+    function mergeWithDefaults(saved) {
+      const merged = structuredClone(DEFAULT_STATE);
+      if (!saved || typeof saved !== 'object') return merged;
+      if (saved.activeTab) merged.activeTab = saved.activeTab;
+      if (typeof saved.restSeconds === 'number') merged.restSeconds = saved.restSeconds;
+      if (typeof saved.motivationalPopups === 'boolean') merged.motivationalPopups = saved.motivationalPopups;
+      if (typeof saved.dismissedInstall === 'boolean') merged.dismissedInstall = saved.dismissedInstall;
+      if (saved.workouts) {
+        if (Array.isArray(saved.workouts.lift_a) && saved.workouts.lift_a.length === 3) {
+          merged.workouts.lift_a = saved.workouts.lift_a;
+        }
+        if (Array.isArray(saved.workouts.lift_b) && saved.workouts.lift_b.length === 3) {
+          merged.workouts.lift_b = saved.workouts.lift_b;
+        }
+      }
+      if (saved.exercises) {
+        for (const k of Object.keys(saved.exercises)) {
+          if (merged.exercises[k]) {
+            merged.exercises[k] = { ...merged.exercises[k], ...saved.exercises[k] };
+          } else if (saved.exercises[k] && saved.exercises[k].name) {
+            merged.exercises[k] = saved.exercises[k];
+          }
+        }
+      }
+      if (saved.draftSets) merged.draftSets = saved.draftSets;
+      if (saved.draftWarmups) merged.draftWarmups = saved.draftWarmups;
+      if (saved.pilates) {
+        for (const k of Object.keys(merged.pilates)) {
+          if (saved.pilates[k] && saved.pilates[k].videoId) {
+            merged.pilates[k].videoId = saved.pilates[k].videoId;
+          }
+        }
+      }
+      if (Array.isArray(saved.history)) merged.history = saved.history;
+      return merged;
+    }
+
+    async function saveState() {
+      const serialized = JSON.stringify(state);
+      try {
+        localStorage.setItem(STORAGE_KEY, serialized);
+      } catch {}
+      await writeToIDB(serialized);
+    }
+
+    async function loadState() {
+      let rawLS = null;
+      try {
+        rawLS = localStorage.getItem(STORAGE_KEY);
+      } catch {}
+      const rawIDB = await readFromIDB();
+
+      let parsed = null;
+      if (rawLS) {
+        try { parsed = JSON.parse(rawLS); } catch {}
+      }
+      if (!parsed && rawIDB) {
+        try { parsed = JSON.parse(rawIDB); } catch {}
+      }
+
+      state = mergeWithDefaults(parsed);
+      await saveState();
+
+      if (navigator.storage && navigator.storage.persist) {
+        try {
+          persistentGranted = await navigator.storage.persist();
+        } catch {}
+      }
+    }
+
+    // Unlock Web Audio on first user touch for iOS Safari timer chimes
+    function unlockAudio() {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) audioCtx = new AudioContextClass();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+    }
+    document.addEventListener('pointerdown', unlockAudio, { once: true });
+
+    function playChime() {
+      try {
+        unlockAudio();
+        if (!audioCtx) return;
+        const notes = [523.25, 659.25, 783.99];
+        notes.forEach((freq, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.value = freq;
+          const start = audioCtx.currentTime + idx * 0.14;
+          gain.gain.setValueAtTime(0.001, start);
+          gain.gain.exponentialRampToValueAtTime(0.18, start + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.35);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(start);
+          osc.stop(start + 0.38);
+        });
+      } catch {}
+    }
+
+    // Rest Timer
+    function startTimer(seconds = state.restSeconds) {
+      clearInterval(timerInterval);
+      timerRemaining = seconds;
+      renderTimer();
+      document.getElementById('timer-bar').classList.add('show');
+      timerInterval = setInterval(() => {
+        timerRemaining--;
+        if (timerRemaining <= 0) {
+          clearInterval(timerInterval);
+          document.getElementById('timer-bar').classList.remove('show');
+          playChime();
+          return;
+        }
+        renderTimer();
+      }, 1000);
+    }
+
+    function adjustTimer(delta) {
+      timerRemaining = Math.max(5, timerRemaining + delta);
+      renderTimer();
+    }
+
+    function stopTimer() {
+      clearInterval(timerInterval);
+      document.getElementById('timer-bar').classList.remove('show');
+    }
+
+    function renderTimer() {
+      const m = String(Math.floor(timerRemaining / 60)).padStart(2, '0');
+      const s = String(timerRemaining % 60).padStart(2, '0');
+      document.getElementById('timer-display').textContent = `${m}:${s}`;
+    }
+
+    // Weekly Progress Calculation (Monday start)
+    function getStartOfWeek(dateObj) {
+      const d = new Date(dateObj);
+      const day = d.getDay();
+      const diff = d.getDate() - day + (day === 0 ? -6 : 1);
+      d.setHours(0, 0, 0, 0);
+      d.setDate(diff);
+      return d;
+    }
+
+    function getThisWeekSessions() {
+      const weekStart = getStartOfWeek(new Date());
+      return state.history.filter(item => new Date(item.date) >= weekStart);
+    }
+
+    function renderWeekCard() {
+      const weekSessions = getThisWeekSessions();
+      const lifts = weekSessions.filter(s => s.category === 'lift');
+      const pilates = weekSessions.filter(s => s.category === 'pilates');
+
+      const pilatesSlots = [];
+      pilates.forEach(p => {
+        if (p.sessionId === 'pilates_full') {
+          pilatesSlots.push({ cls: 'filled-pilates', label: 'Pilates 1', sub: 'Full-Body ✓' });
+          pilatesSlots.push({ cls: 'filled-pilates', label: 'Pilates 2', sub: 'Full-Body ✓' });
+        } else {
+          pilatesSlots.push({ cls: 'filled-pilates', label: p.shortName, sub: 'Done' });
+        }
+      });
+
+      const slotsEl = document.getElementById('week-slots');
+      const summaryEl = document.getElementById('week-summary-text');
+      const badgeEl = document.getElementById('week-goal-badge');
+
+      const slots = [
+        lifts[0]
+          ? { cls: 'filled-lift', label: lifts[0].shortName, sub: 'Done' }
+          : { cls: '', label: 'Lift 1', sub: 'Workout A/B' },
+        lifts[1]
+          ? { cls: 'filled-lift', label: lifts[1].shortName, sub: 'Done' }
+          : { cls: '', label: 'Lift 2', sub: 'Workout A/B' },
+        pilatesSlots[0] || { cls: '', label: 'Pilates 1', sub: 'Mat Flow' },
+        pilatesSlots[1] || { cls: '', label: 'Pilates 2', sub: 'Or 1x Full' }
+      ];
+
+      slotsEl.innerHTML = slots.map(s => `
+        <div class="slot ${s.cls}">
+          ${s.label}
+          <span>${s.sub}</span>
+        </div>
+      `).join('');
+
+      const liftCredits = Math.min(2, lifts.length);
+      const pilatesCredits = Math.min(2, pilatesSlots.length);
+      const totalCredits = liftCredits + pilatesCredits;
+      const goalComplete = liftCredits >= 2 && pilatesCredits >= 2;
+
+      if (goalComplete) {
+        summaryEl.textContent = `4 of 4 weekly targets completed`;
+        badgeEl.textContent = 'Weekly Goal Met!';
+        badgeEl.classList.add('done');
+      } else {
+        summaryEl.textContent = `${totalCredits} of 4 weekly targets completed`;
+        badgeEl.textContent = 'In Progress';
+        badgeEl.classList.remove('done');
+      }
+    }
+
+    // Tabs & Session Rendering
+    const SESSION_TABS = [
+      { id: 'lift_a', title: 'Lift A', sub: '3 Exercises', type: 'lift' },
+      { id: 'lift_b', title: 'Lift B', sub: '3 Exercises', type: 'lift' },
+      { id: 'pilates_a', title: 'Pilates A', sub: 'Core & Abs', type: 'pilates' },
+      { id: 'pilates_b', title: 'Pilates B', sub: 'Glutes & Hips', type: 'pilates' },
+      { id: 'pilates_full', title: 'Pilates Full', sub: 'Busy Week 1x', type: 'pilates' }
+    ];
+
+    function selectTab(id) {
+      state.activeTab = id;
+      saveState();
+      renderPills();
+      renderSession();
+    }
+
+    function renderPills() {
+      const wrap = document.getElementById('workout-pills');
+      wrap.innerHTML = SESSION_TABS.map(tab => {
+        const activeCls = state.activeTab === tab.id ? `active-${tab.type}` : '';
+        return `
+          <button class="pill ${activeCls}" onclick="selectTab('${tab.id}')">
+            <span>${tab.title}</span>
+            <small>${tab.sub}</small>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function getExercisesForWorkout(workoutId) {
+      const ids = state.workouts[workoutId] || [];
+      return ids.map(id => state.exercises[id]).filter(Boolean);
+    }
+
+    function calcWarmupWeight(ex) {
+      if (ex.weight <= 0) return 0;
+      const step = ex.increment < 5 ? 2.5 : 5;
+      return Math.max(step, Math.round((ex.weight * 0.5) / step) * step);
+    }
+
+    function getDraftWarmupForExercise(ex) {
+      if (!state.draftWarmups) state.draftWarmups = {};
+      if (!state.draftWarmups[ex.id]) {
+        state.draftWarmups[ex.id] = {
+          weight: calcWarmupWeight(ex),
+          reps: 8,
+          done: false
+        };
+      }
+      return state.draftWarmups[ex.id];
+    }
+
+    function updateDraftWarmup(exId, field, value) {
+      const ex = state.exercises[exId];
+      const wu = getDraftWarmupForExercise(ex);
+      if (field === 'weight') {
+        wu.weight = Math.max(0, Number(value) || 0);
+      } else if (field === 'reps') {
+        wu.reps = Math.max(0, Math.round(Number(value) || 0));
+      } else if (field === 'done') {
+        wu.done = !wu.done;
+      }
+      saveState();
+      renderSession();
+    }
+
+    function getDraftSetsForExercise(ex) {
+      if (!state.draftSets[ex.id] || state.draftSets[ex.id].length !== ex.sets) {
+        state.draftSets[ex.id] = Array.from({ length: ex.sets }, () => ({
+          weight: ex.weight,
+          reps: ex.minReps,
+          done: false
+        }));
+      }
+      return state.draftSets[ex.id];
+    }
+
+    function updateDraftSet(exId, setIdx, field, value) {
+      const ex = state.exercises[exId];
+      const sets = getDraftSetsForExercise(ex);
+      if (field === 'weight') {
+        sets[setIdx].weight = Math.max(0, Number(value) || 0);
+      } else if (field === 'reps') {
+        sets[setIdx].reps = Math.max(0, Math.round(Number(value) || 0));
+      } else if (field === 'done') {
+        sets[setIdx].done = !sets[setIdx].done;
+        if (sets[setIdx].done) {
+          startTimer();
+          triggerMotivationalQuote(false);
+        }
+      }
+      saveState();
+      renderSession();
+    }
+
+    function updateExerciseNote(exId, text) {
+      state.exercises[exId].note = text;
+      saveState();
+    }
+
+    function renderSession() {
+      const container = document.getElementById('session-container');
+      const tab = state.activeTab;
+
+      if (tab === 'lift_a' || tab === 'lift_b') {
+        const list = getExercisesForWorkout(tab);
+        const cardsHtml = list.map((ex, slotIdx) => {
+          const wu = getDraftWarmupForExercise(ex);
+          const sets = getDraftSetsForExercise(ex);
+          const allHitTop = sets.every(s => s.done && s.reps >= ex.maxReps && s.weight >= ex.weight);
+          const nextWeight = +(ex.weight + ex.increment).toFixed(2);
+
+          return `
+            <div class="card">
+              <div class="ex-header">
+                <div>
+                  <h3 class="ex-title">${ex.name}</h3>
+                  <div class="ex-meta">${ex.category} • ${ex.muscles}</div>
+                </div>
+                <div class="ex-actions">
+                  <div class="range-tag">1 WU + ${ex.sets} × ${ex.minReps}–${ex.maxReps}</div>
+                  <button type="button" class="switch-ex-btn" onclick="openExercisePicker('${tab}', ${slotIdx})">
+                    ⇄ Switch
+                  </button>
+                </div>
+              </div>
+
+              <div class="progression-hint ${allHitTop ? 'ready' : ''}">
+                <span>
+                  ${allHitTop
+                    ? `Ready to level up! Saving bumps target to <strong>${nextWeight} lbs</strong>.`
+                    : `Working Target: <strong>${ex.weight} lbs</strong> • Hit ${ex.maxReps} reps on Sets 1–${ex.sets} → ${nextWeight} lbs`
+                  }
+                </span>
+              </div>
+
+              <div class="set-list">
+                <div class="set-row warmup-row ${wu.done ? 'completed' : ''}">
+                  <div class="warmup-badge">Warmup<span>~50%</span></div>
+                  <div>
+                    <div class="stepper">
+                      <button type="button" onclick="updateDraftWarmup('${ex.id}', 'weight', ${+(wu.weight - ex.increment).toFixed(2)})">−</button>
+                      <input type="number" step="0.5" value="${wu.weight}" onchange="updateDraftWarmup('${ex.id}', 'weight', this.value)" aria-label="Warmup weight in pounds" />
+                      <button type="button" onclick="updateDraftWarmup('${ex.id}', 'weight', ${+(wu.weight + ex.increment).toFixed(2)})">+</button>
+                    </div>
+                    <div class="unit-label">LBS</div>
+                  </div>
+                  <div>
+                    <div class="stepper">
+                      <button type="button" onclick="updateDraftWarmup('${ex.id}', 'reps', ${wu.reps - 1})">−</button>
+                      <input type="number" value="${wu.reps}" onchange="updateDraftWarmup('${ex.id}', 'reps', this.value)" aria-label="Warmup repetitions" />
+                      <button type="button" onclick="updateDraftWarmup('${ex.id}', 'reps', ${wu.reps + 1})">+</button>
+                    </div>
+                    <div class="unit-label">REPS</div>
+                  </div>
+                  <button type="button" class="check-btn" onclick="updateDraftWarmup('${ex.id}', 'done')" aria-label="Mark warmup complete">✓</button>
+                </div>
+                ${sets.map((s, idx) => `
+                  <div class="set-row ${s.done ? 'completed' : ''}">
+                    <div class="set-num">Set ${idx + 1}</div>
+                    <div>
+                      <div class="stepper">
+                        <button type="button" onclick="updateDraftSet('${ex.id}', ${idx}, 'weight', ${+(s.weight - ex.increment).toFixed(2)})">−</button>
+                        <input type="number" step="0.5" value="${s.weight}" onchange="updateDraftSet('${ex.id}', ${idx}, 'weight', this.value)" aria-label="Weight in pounds" />
+                        <button type="button" onclick="updateDraftSet('${ex.id}', ${idx}, 'weight', ${+(s.weight + ex.increment).toFixed(2)})">+</button>
+                      </div>
+                      <div class="unit-label">LBS</div>
+                    </div>
+                    <div>
+                      <div class="stepper">
+                        <button type="button" onclick="updateDraftSet('${ex.id}', ${idx}, 'reps', ${s.reps - 1})">−</button>
+                        <input type="number" value="${s.reps}" onchange="updateDraftSet('${ex.id}', ${idx}, 'reps', this.value)" aria-label="Repetitions" />
+                        <button type="button" onclick="updateDraftSet('${ex.id}', ${idx}, 'reps', ${s.reps + 1})">+</button>
+                      </div>
+                      <div class="unit-label">REPS</div>
+                    </div>
+                    <button type="button" class="check-btn" onclick="updateDraftSet('${ex.id}', ${idx}, 'done')" aria-label="Mark set complete">✓</button>
+                  </div>
+                `).join('')}
+              </div>
+
+              <div style="font-size:12px; color:var(--muted); margin-top:10px;">
+                <strong>Form cue:</strong> ${ex.cue}
+              </div>
+
+              <div class="note-row">
+                <input
+                  type="text"
+                  class="note-input"
+                  placeholder="Personal note (e.g., seat height, pin setting)..."
+                  value="${escapeHtml(ex.note || '')}"
+                  onchange="updateExerciseNote('${ex.id}', this.value)"
+                />
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        const title = tab === 'lift_a' ? 'Finish & Save Lift A' : 'Finish & Save Lift B';
+        container.innerHTML = `
+          ${cardsHtml}
+          <button class="btn btn-lift" onclick="completeLiftWorkout('${tab}')">${title}</button>
+        `;
+      } else {
+        const p = state.pilates[tab];
+        const isOnline = navigator.onLine !== false;
+        container.innerHTML = `
+          <div class="card">
+            <div class="ex-header">
+              <div>
+                <h3 class="ex-title">${p.title}</h3>
+                <div class="ex-meta">${p.subtitle}</div>
+              </div>
+            </div>
+            <p style="font-size:13px; color:var(--muted); margin:6px 0 0;">${p.description}</p>
+
+            ${isOnline ? `
+              <div class="video-wrap">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/${p.videoId}?rel=0&playsinline=1"
+                  title="${p.title}"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            ` : ''}
+
+            <div class="offline-cues ${!isOnline ? 'show' : ''}">
+              <strong>Offline Mat Flow Cues:</strong>
+              <ul style="margin:6px 0 0; padding-left:18px;">
+                ${p.offlineCues.map(c => `<li>${c}</li>`).join('')}
+              </ul>
+            </div>
+
+            <a class="btn btn-outline" href="https://www.youtube.com/watch?v=${p.videoId}" target="_blank" rel="noopener">
+              Open in YouTube App (Cast / AirPlay to Gym TV)
+            </a>
+
+            <button class="btn btn-pilates" onclick="completePilatesSession('${p.id}')">
+              Mark ${p.title.split(':')[0]} Complete
+            </button>
+
+            <div class="tv-tip">
+              <strong>Gym TV Tip:</strong> Tap <em>Open in YouTube App</em> above, then tap the Cast / AirPlay icon at the top of the video player to stream directly onto the gym TV.
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    // Exercise Library Picker Logic
+    function openExercisePicker(workoutId, slotIndex) {
+      pickerTargetWorkout = workoutId;
+      pickerTargetIndex = slotIndex;
+      const currentEx = getExercisesForWorkout(workoutId)[slotIndex];
+      pickerActiveCategory = currentEx ? currentEx.category : 'All';
+      document.getElementById('picker-title').textContent = `Switch Exercise #${slotIndex + 1} (${workoutId === 'lift_a' ? 'Lift A' : 'Lift B'})`;
+      document.getElementById('picker-search').value = '';
+      document.getElementById('custom-ex-box').classList.remove('show');
+      renderPickerCategories();
+      renderPickerList();
+      document.getElementById('picker-backdrop').classList.add('show');
+    }
+
+    function closePickerModal(event) {
+      if (event.target.id === 'picker-backdrop') forceClosePicker();
+    }
+
+    function forceClosePicker() {
+      document.getElementById('picker-backdrop').classList.remove('show');
+    }
+
+    function selectPickerCategory(cat) {
+      pickerActiveCategory = cat;
+      renderPickerCategories();
+      renderPickerList();
+    }
+
+    function renderPickerCategories() {
+      const wrap = document.getElementById('picker-categories');
+      wrap.innerHTML = EXERCISE_CATEGORIES.map(cat => `
+        <button type="button" class="cat-pill ${pickerActiveCategory === cat ? 'active' : ''}" onclick="selectPickerCategory('${cat}')">
+          ${cat}
+        </button>
+      `).join('');
+    }
+
+    function renderPickerList() {
+      const query = (document.getElementById('picker-search').value || '').trim().toLowerCase();
+      const allExercises = Object.values(state.exercises);
+      const currentSlotId = (state.workouts[pickerTargetWorkout] || [])[pickerTargetIndex];
+
+      const filtered = allExercises.filter(ex => {
+        const matchesCat = pickerActiveCategory === 'All' || ex.category === pickerActiveCategory;
+        if (!matchesCat) return false;
+        if (!query) return true;
+        return (
+          ex.name.toLowerCase().includes(query) ||
+          ex.muscles.toLowerCase().includes(query) ||
+          ex.category.toLowerCase().includes(query)
+        );
+      });
+
+      document.getElementById('picker-count-text').textContent = `${filtered.length} of ${allExercises.length} exercises`;
+
+      const listEl = document.getElementById('picker-list');
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div style="text-align:center; padding:24px 12px; color:var(--muted); font-size:13px;">No matching exercises found. Tap <strong>+ Custom Exercise</strong> above to add it!</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(ex => {
+        const isCurrent = ex.id === currentSlotId;
+        const unit = ex.category === 'Core' && ex.minReps >= 20 ? 'sec' : 'reps';
+        return `
+          <button type="button" class="lib-item ${isCurrent ? 'current-slot' : ''}" onclick="chooseExerciseForSlot('${ex.id}')">
+            <div>
+              <div class="lib-item-name">${ex.name} ${isCurrent ? '✓' : ''}</div>
+              <div class="lib-item-sub">${ex.muscles} • ${ex.sets} × ${ex.minReps}–${ex.maxReps} ${unit}</div>
+            </div>
+            <div class="lib-item-right">
+              <span class="lib-cat-tag">${ex.category}</span>
+              <div class="lib-wt-tag">${ex.weight} lbs</div>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function chooseExerciseForSlot(exId) {
+      if (!state.workouts[pickerTargetWorkout]) return;
+      state.workouts[pickerTargetWorkout][pickerTargetIndex] = exId;
+      saveState();
+      forceClosePicker();
+      renderSession();
+      renderVault();
+    }
+
+    function toggleCustomExForm() {
+      const box = document.getElementById('custom-ex-box');
+      box.classList.toggle('show');
+      if (box.classList.contains('show')) {
+        document.getElementById('custom-ex-name').focus();
+      }
+    }
+
+    function saveAndSelectCustomExercise() {
+      const rawName = (document.getElementById('custom-ex-name').value || '').trim();
+      if (!rawName) {
+        alert('Please enter an exercise name first.');
+        return;
+      }
+      const cat = document.getElementById('custom-ex-cat').value || 'Legs';
+      const wt = Math.max(0, Number(document.getElementById('custom-ex-weight').value) || 0);
+      const id = 'custom_' + rawName.toLowerCase().replace(/[^a-z0-9]+/g, '_') + '_' + Date.now().toString().slice(-4);
+
+      state.exercises[id] = {
+        id,
+        category: cat,
+        name: rawName,
+        muscles: cat,
+        sets: 3,
+        minReps: 8,
+        maxReps: 12,
+        weight: wt,
+        increment: wt < 30 ? 2.5 : 5,
+        cue: 'Focus on smooth, controlled reps with full range of motion.',
+        note: ''
+      };
+
+      document.getElementById('custom-ex-name').value = '';
+      chooseExerciseForSlot(id);
+    }
+
+    function completeLiftWorkout(workoutId) {
+      const list = getExercisesForWorkout(workoutId);
+      const completedSummary = [];
+      const levelUps = [];
+
+      list.forEach(ex => {
+        const sets = getDraftSetsForExercise(ex);
+        const doneSets = sets.filter(s => s.done);
+        if (doneSets.length > 0) {
+          const bestWeight = Math.max(...doneSets.map(s => s.weight));
+          const repsStr = doneSets.map(s => s.reps).join('/');
+          completedSummary.push(`${ex.name}: ${bestWeight} lbs (${repsStr})`);
+
+          if (doneSets.length >= ex.sets) {
+            const actualWeight = Math.min(...doneSets.map(s => s.weight));
+            if (doneSets.every(s => s.reps >= ex.maxReps && s.weight >= actualWeight)) {
+              const newWeight = +(actualWeight + ex.increment).toFixed(2);
+              ex.weight = newWeight;
+              levelUps.push(`${ex.name} → ${newWeight} lbs (reset to ${ex.minReps} reps)`);
+            } else if (actualWeight !== ex.weight) {
+              ex.weight = actualWeight;
+            }
+          }
+        }
+      });
+
+      if (completedSummary.length === 0) {
+        showModal('Check Off a Set First', 'Tap the checkmark on at least one completed working set before saving the workout.', [], false);
+        return;
+      }
+
+      list.forEach(ex => {
+        state.draftSets[ex.id] = Array.from({ length: ex.sets }, () => ({
+          weight: ex.weight,
+          reps: ex.minReps,
+          done: false
+        }));
+        if (!state.draftWarmups) state.draftWarmups = {};
+        state.draftWarmups[ex.id] = {
+          weight: calcWarmupWeight(ex),
+          reps: 8,
+          done: false
+        };
+      });
+
+      const shortName = workoutId === 'lift_a' ? 'Lift A' : 'Lift B';
+      const titleNames = list.map(e => e.name).join(' / ');
+      state.history.unshift({
+        id: 'hist_' + Date.now(),
+        date: new Date().toISOString(),
+        category: 'lift',
+        sessionId: workoutId,
+        shortName,
+        title: `${shortName} (${titleNames})`,
+        details: completedSummary.join(' • ')
+      });
+
+      stopTimer();
+      hideQuoteToast();
+      saveState();
+      renderWeekCard();
+      renderSession();
+      renderHistory();
+
+      showModal(
+        `${shortName} Saved!`,
+        levelUps.length > 0
+          ? 'You hit the top of your rep range—your weights automatically progressed for next session:'
+          : 'Great session! Keep building reps toward the top of your range.',
+        levelUps,
+        true
+      );
+    }
+
+    function completePilatesSession(pilatesId) {
+      const p = state.pilates[pilatesId];
+      const shortMap = {
+        pilates_a: 'Pilates A',
+        pilates_b: 'Pilates B',
+        pilates_full: 'Full-Body'
+      };
+
+      state.history.unshift({
+        id: 'hist_' + Date.now(),
+        date: new Date().toISOString(),
+        category: 'pilates',
+        sessionId: pilatesId,
+        shortName: shortMap[pilatesId] || 'Pilates',
+        title: p.title,
+        details: p.subtitle
+      });
+
+      hideQuoteToast();
+      saveState();
+      renderWeekCard();
+      renderHistory();
+
+      const modalBody = pilatesId === 'pilates_full'
+        ? 'Logged as both Pilates 1 & Pilates 2 for your weekly achievement! Your core, hips, and recovery are dialed in.'
+        : 'Logged to your weekly rhythm. Your core, hips, and recovery are dialed in.';
+
+      showModal(
+        `${shortMap[pilatesId]} Complete!`,
+        modalBody,
+        [],
+        true
+      );
+    }
+
+    // History View
+    function renderHistory() {
+      const el = document.getElementById('history-list');
+      if (state.history.length === 0) {
+        el.innerHTML = `<p style="font-size:13px; color:var(--muted); margin:0;">No sessions logged yet. Complete your first Lift or Pilates flow on the Train tab!</p>`;
+        return;
+      }
+
+      el.innerHTML = state.history.map(item => {
+        const d = new Date(item.date).toLocaleDateString(undefined, {
+          weekday: 'short', month: 'short', day: 'numeric'
+        });
+        const badgeCls = item.category === 'lift' ? 'badge-lift' : 'badge-pilates';
+        return `
+          <div class="history-item">
+            <div>
+              <span class="badge-type ${badgeCls}">${item.shortName}</span>
+              <div style="font-size:14px; font-weight:700;">${item.title}</div>
+              <div style="font-size:12px; color:var(--muted); margin-top:2px;">${item.details}</div>
+            </div>
+            <div style="text-align:right; flex-shrink:0;">
+              <div style="font-size:12px; color:var(--muted);">${d}</div>
+              <button onclick="deleteHistoryEntry('${item.id}')" style="border:none; background:none; color:var(--muted); font-size:11px; text-decoration:underline; padding:4px 0; cursor:pointer;">Remove</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function deleteHistoryEntry(id) {
+      if (!confirm('Remove this logged session from history?')) return;
+      state.history = state.history.filter(h => h.id !== id);
+      saveState();
+      renderWeekCard();
+      renderHistory();
+    }
+
+    // Vault & Settings View
+    function renderVault() {
+      const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+      const statusText = document.getElementById('storage-status-text');
+      const vaultDot = document.getElementById('vault-dot');
+      const vaultLabel = document.getElementById('vault-label');
+
+      statusText.innerHTML = `
+        <strong>Dual-Sync Vault:</strong> Active (localStorage + IndexedDB auto-recovery)<br/>
+        <strong>Exercise Library:</strong> ${Object.keys(state.exercises).length} movements loaded<br/>
+        <strong>Home Screen Mode:</strong> ${isStandalone ? 'Installed (Protected from 7-day Safari tab cleanup)' : 'Browser Tab (Add to Home Screen in Safari for permanent iOS lock)'}<br/>
+        <strong>OS Persistent Storage:</strong> ${persistentGranted ? 'Granted' : 'Standard'}
+      `;
+
+      vaultDot.style.background = isStandalone ? 'var(--pilates)' : 'var(--gold)';
+      vaultLabel.textContent = isStandalone ? 'Vault Locked' : 'Backup / Tip';
+
+      document.getElementById('setting-quotes').checked = !!state.motivationalPopups;
+      document.getElementById('setting-rest').value = state.restSeconds;
+
+      // Show the currently active Lift A & Lift B exercises for quick weight/increment tuning
+      const activeIds = Array.from(new Set([
+        ...(state.workouts.lift_a || []),
+        ...(state.workouts.lift_b || [])
+      ]));
+      const activeExercises = activeIds.map(id => state.exercises[id]).filter(Boolean);
+
+      document.getElementById('increment-settings').innerHTML = activeExercises.map(ex => `
+        <div class="setting-row">
+          <div>
+            <div style="font-weight:700;">${ex.name}</div>
+            <div style="font-size:12px; color:var(--muted);">Warmup auto-sets to ${calcWarmupWeight(ex)} lbs</div>
+          </div>
+          <div class="dual-inputs">
+            <div class="mini-field">
+              <span>Current (lbs)</span>
+              <input type="number" step="0.5" min="0" max="500" value="${ex.weight}" onchange="updateCurrentWeight('${ex.id}', this.value)" aria-label="Current working weight" />
+            </div>
+            <div class="mini-field">
+              <span>Jump (+lbs)</span>
+              <input type="number" step="0.5" min="0.5" max="25" value="${ex.increment}" onchange="updateIncrement('${ex.id}', this.value)" aria-label="Weight increment" />
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('video-settings').innerHTML = Object.values(state.pilates).map(p => `
+        <div class="setting-row">
+          <div style="font-weight:700; font-size:13px;">${p.title}</div>
+          <input type="text" value="${p.videoId}" onchange="updateVideoId('${p.id}', this.value)" aria-label="YouTube Video ID" />
+        </div>
+      `).join('');
+    }
+
+    function toggleQuotesSetting(enabled) {
+      state.motivationalPopups = !!enabled;
+      saveState();
+      if (enabled) triggerMotivationalQuote(true);
+      else hideQuoteToast();
+    }
+
+    function updateRestSetting(val) {
+      state.restSeconds = Math.max(15, Math.min(300, Number(val) || 90));
+      saveState();
+    }
+
+    function updateCurrentWeight(exId, val) {
+      const ex = state.exercises[exId];
+      const num = Math.max(0, Number(val) || 0);
+      ex.weight = num;
+      if (state.draftSets[exId]) {
+        state.draftSets[exId].forEach(s => {
+          if (!s.done) s.weight = num;
+        });
+      }
+      const wu = getDraftWarmupForExercise(ex);
+      if (!wu.done) {
+        wu.weight = calcWarmupWeight(ex);
+      }
+      saveState();
+      renderVault();
+      renderSession();
+    }
+
+    function updateIncrement(exId, val) {
+      const num = Math.max(0.5, Number(val) || 5);
+      state.exercises[exId].increment = num;
+      saveState();
+      renderVault();
+      renderSession();
+    }
+
+    function updateVideoId(pilatesId, raw) {
+      const trimmed = raw.trim();
+      const match = trimmed.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/);
+      state.pilates[pilatesId].videoId = match ? match[1] : trimmed;
+      saveState();
+      renderVault();
+      renderSession();
+    }
+
+    async function exportBackupFile() {
+      const json = JSON.stringify(state, null, 2);
+      const dateStr = new Date().toISOString().slice(0, 10);
+      const filename = `bufflili-backup-${dateStr}.json`;
+      const blob = new Blob([json], { type: 'application/json' });
+
+      if (navigator.canShare && navigator.share) {
+        try {
+          const file = new File([blob], filename, { type: 'application/json' });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({ files: [file], title: 'BuffLili Backup' });
+            return;
+          }
+        } catch {}
+      }
+
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    async function copyBackupClipboard() {
+      try {
+        await navigator.clipboard.writeText(JSON.stringify(state));
+        showModal('Backup Copied', 'Your BuffLili backup JSON is copied to the clipboard. Paste it into Apple Notes for safekeeping.', [], false);
+      } catch {
+        showModal('Copy Unavailable', 'Use Save Backup File above to save directly to your iPhone Files app.', [], false);
+      }
+    }
+
+    function importBackupFile(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = async () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          state = mergeWithDefaults(parsed);
+          await saveState();
+          renderAll();
+          showModal('Backup Restored!', 'All weights, settings, and workout history have been restored.', [], false);
+        } catch {
+          showModal('Invalid File', 'Could not read that backup file. Make sure it is a valid BuffLili .json backup.', [], false);
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    async function promptPasteRestore() {
+      const text = prompt('Paste your BuffLili JSON backup code here:');
+      if (!text) return;
+      try {
+        const parsed = JSON.parse(text);
+        state = mergeWithDefaults(parsed);
+        await saveState();
+        renderAll();
+        showModal('Backup Restored!', 'All weights, settings, and workout history have been restored.', [], false);
+      } catch {
+        showModal('Invalid Backup Code', 'The pasted text was not valid JSON.', [], false);
+      }
+    }
+
+    async function safeResetAll() {
+      if (!confirm('Step 1 of 2: Are you sure you want to reset all BuffLili weights and history?')) return;
+      if (!confirm('Step 2 of 2: Final confirmation — erase all data and return to defaults?')) return;
+      state = structuredClone(DEFAULT_STATE);
+      await saveState();
+      renderAll();
+      showModal('Reset Complete', 'BuffLili has been reset to starting defaults.', [], false);
+    }
+
+    // Navigation & Modals
+    function switchView(viewName) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+      document.getElementById(`view-${viewName}`).classList.add('active');
+      document.getElementById(`nav-${viewName}`).classList.add('active');
+      if (viewName === 'vault') renderVault();
+      if (viewName === 'history') renderHistory();
+    }
+
+    function showModal(title, body, levelUps, includeQuote = false) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').textContent = body;
+
+      const quoteEl = document.getElementById('modal-quote');
+      if (includeQuote && state.motivationalPopups) {
+        quoteEl.textContent = `“${getRandomQuote()}”`;
+        quoteEl.style.display = 'block';
+      } else {
+        quoteEl.style.display = 'none';
+      }
+
+      const listEl = document.getElementById('modal-levelups');
+      if (levelUps && levelUps.length > 0) {
+        listEl.style.display = 'block';
+        listEl.innerHTML = levelUps.map(item => `<div>⬆ ${item}</div>`).join('');
+      } else {
+        listEl.style.display = 'none';
+      }
+      document.getElementById('modal-backdrop').classList.add('show');
+    }
+
+    function closeModal(event) {
+      if (event.target.id === 'modal-backdrop') forceCloseModal();
+    }
+
+    function forceCloseModal() {
+      document.getElementById('modal-backdrop').classList.remove('show');
+    }
+
+    function dismissInstallBanner() {
+      state.dismissedInstall = true;
+      saveState();
+      document.getElementById('install-banner').classList.remove('show');
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    function renderAll() {
+      const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+      if (!isStandalone && !state.dismissedInstall) {
+        document.getElementById('install-banner').classList.add('show');
+      }
+      renderWeekCard();
+      renderPills();
+      renderSession();
+      renderHistory();
+      renderVault();
+    }
+
+    window.addEventListener('online', renderSession);
+    window.addEventListener('offline', renderSession);
+
+    setupAppIconsAndManifest();
+    loadState().then(renderAll);
+  </script>
+</body>
+</html>
